@@ -1,0 +1,178 @@
+# Hungarian translation of gnome-pilot-conduits.
+# Copyright (C) 2000, 2004, 2006, 2010 Free Software Foundation, Inc.
+# This file is distributed under the same license as the gnome-pilot-conduits package.
+#
+# Szabolcs Ban <shooby at gnome dot hu>, 2000.
+# Zoltan Kota <z.kota at gmx dot net>, 2004.
+# Gabor Kelemen <kelemeng at gnome dot hu>, 2006, 2010.
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-pilot-conduits master\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2010-12-26 18:48+0100\n"
+"PO-Revision-Date: 2010-12-26 18:50+0100\n"
+"Last-Translator: Gabor Kelemen <kelemeng at gnome dot hu>\n"
+"Language-Team: Hungarian <gnome at fsf dot hu>\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: KBabel 1.11.4\n"
+"Plural-Forms:  nplurals=2; plural=(n != 1);\n"
+
+#: ../email/email_conduit.c:69
+#, c-format
+msgid "Unable load key email-conduit/%s/sendmail: %s"
+msgstr "Nem tölthető be az email-conduit/%s/sendmail kulcs: %s"
+
+#: ../email/email_conduit.c:77
+#, c-format
+msgid "Unable load key email-conduit/%s/send_action: %s"
+msgstr "Nem tölthető be az email-conduit/%s/send_action kulcs: %s"
+
+#: ../email/email_conduit.c:88
+#, c-format
+msgid "Unable load key email-conduit/%s/receive_action: %s"
+msgstr "Nem tölthető be az email-conduit/%s/receive_action kulcs: %s"
+
+#. send_action option menu
+#: ../email/email_conduit.c:810
+msgid "Send Action:"
+msgstr "Küldési művelet:"
+
+#: ../email/email_conduit.c:813
+msgid "Delete from PDA"
+msgstr "Törlés a PDA-ról"
+
+#: ../email/email_conduit.c:815
+msgid "File on PDA"
+msgstr "Fájl a PDA-n marad"
+
+#. from_address entry
+#: ../email/email_conduit.c:822
+msgid "From:"
+msgstr "Feladó:"
+
+#. sendmail entry
+#: ../email/email_conduit.c:831
+msgid "Sendmail command:"
+msgstr "Levélküldési parancs:"
+
+#. receive_action option menu
+#: ../email/email_conduit.c:841
+msgid "Receive Action:"
+msgstr "Fogadási művelet:"
+
+#: ../email/email_conduit.c:844
+msgid "Copy from Inbox"
+msgstr "Másolás az Inbox-ból"
+
+#: ../email/email_conduit.c:846
+msgid "Delete from Inbox"
+msgstr "Törlés az Inbox-ból"
+
+#: ../email/email_conduit.c:848
+msgid "Mirror Inbox"
+msgstr "Inbox tükrözése"
+
+#. mbox_file entry
+#: ../email/email_conduit.c:856
+msgid "Copy mail from:"
+msgstr "Levél másolása a következő helyről:"
+
+#: ../email/email_conduit.c:859
+msgid "Select a file"
+msgstr "Válasszon fájlt"
+
+#: ../expense/expense_conduit.c:252
+msgid "Unknown Currency Symbol"
+msgstr "Ismeretlen pénznem szimbólum"
+
+#: ../expense/expense_conduit.c:298 ../expense/expense_conduit.c:300
+msgid "No dir specified. Please run expense conduit capplet first."
+msgstr "Nincs könyvtár megadva. Kérem futtassa először az expense csatorna cappletet."
+
+#: ../expense/expense_conduit.c:487
+msgid "Day/Month/Year"
+msgstr "Nap/Hónap/Év"
+
+#: ../expense/expense_conduit.c:488
+msgid "Month/Day/Year"
+msgstr "Hónap/Nap/Év"
+
+#: ../expense/expense_conduit.c:489
+msgid "Since 1970-01-01 (in sec)"
+msgstr "1970-01-01 óta (másodpercben)"
+
+#: ../expense/expense_conduit.c:490
+msgid "Local format"
+msgstr "Helyi formátum"
+
+#: ../expense/expense_conduit.c:499
+msgid "Simple"
+msgstr "Egyszerű"
+
+#: ../expense/expense_conduit.c:500
+msgid "Complex"
+msgstr "Komplex"
+
+#: ../expense/expense_conduit.c:512
+msgid "Expense Directory:"
+msgstr "Expense könyvtár:"
+
+#: ../expense/expense_conduit.c:513
+msgid "Directory Mode:"
+msgstr "Könyvtár mód:"
+
+#: ../expense/expense_conduit.c:514
+msgid "File Mode:"
+msgstr "Fájl mód:"
+
+#. set the date format
+#: ../expense/expense_conduit.c:535
+msgid "Date Format:"
+msgstr "Dátumformátum:"
+
+#. set the writeout format
+#: ../expense/expense_conduit.c:549
+msgid "Output Format:"
+msgstr "Kimeneti formátum:"
+
+#: ../memo_file/memo_file_conduit.c:1295
+msgid "Memos directory:"
+msgstr "Memo könyvtár:"
+
+#: ../memo_file/memo_file_conduit.c:1296
+msgid "Ignore start:"
+msgstr "Kihagyás kezdete:"
+
+#: ../memo_file/memo_file_conduit.c:1297
+msgid "Ignore end:"
+msgstr "Kihagyás vége:"
+
+#: ../memo_file/memo_file_conduit.c:1298
+msgid "Directory mode:"
+msgstr "Könyvtár mód:"
+
+#: ../memo_file/memo_file_conduit.c:1299
+msgid "Files mode:"
+msgstr "Fájl mód:"
+
+#: ../memo_file/memo_file_conduit.c:1300
+msgid "Secret files mode:"
+msgstr "Titkos fájlok módja"
+
+#: ../memo_file/memo_file_conduit.c:1513 ../memo_file/memo_file_conduit.c:1515
+msgid "No dir specified. Please run memo_file conduit capplet first."
+msgstr "Nincs könyvtár megadva. Kérem futtassa először memo_file csatorna cappletet."
+
+#: ../time/time-conduit.c:105
+msgid "Please note, that PalmOS 3.3 can not properly set the time."
+msgstr ""
+"Kérem vegye figyelembe, hogy a PalmOS 3.3 nem tudja megfelelően beállítani "
+"az időt."
+
+#: ../time/time-conduit.c:179
+msgid "Unable to set time due to PalmOS 3.3"
+msgstr "A PalmOS 3.3 miatt nem lehet az időt beállítani"
+

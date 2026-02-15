@@ -1,0 +1,177 @@
+# Dansk translation of gnome-pilot-conduits.
+# Copyright (C) 2010 Free Software Foundation, Inc og nedenstående oversættere.
+# Kenneth Christiansen <kenneth@ripen.dk>, 1999-2000.
+# Keld Simonsen <keld@dkuug.dk>, 2000.
+# Joe Hansen <joedalton2@yahoo.dk>, 2009, 2010.
+#
+# mode -> tilstand
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-pilot-conduits \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2010-10-29 00:14+0200\n"
+"PO-Revision-Date: 2010-10-24 13:01+01:00\n"
+"Last-Translator: Joe Hansen <joedalton2@yahoo.dk>\n"
+"Language-Team: Danish <dansk@dansk-gruppen.dk>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../email/email_conduit.c:69
+#, c-format
+msgid "Unable load key email-conduit/%s/sendmail: %s"
+msgstr "Kunne ikke indlæse nøglen email-conduit/%s/sendmail: %s"
+
+#: ../email/email_conduit.c:77
+#, c-format
+msgid "Unable load key email-conduit/%s/send_action: %s"
+msgstr "Kunne ikke indlæse nøglen email-conduit/%s/send_action: %s"
+
+#: ../email/email_conduit.c:88
+#, c-format
+msgid "Unable load key email-conduit/%s/receive_action: %s"
+msgstr "Kunne ikke indlæse nøglen email-conduit/%s/receive_action: %s"
+
+# Er dette i betydningen "afsendelse af en handling"? 
+# Er det ikke snarere en afsendelseshandling/sendehandling?
+#. send_action option menu
+#: ../email/email_conduit.c:810
+msgid "Send Action:"
+msgstr "Afsendelseshandling:"
+
+#: ../email/email_conduit.c:813
+msgid "Delete from PDA"
+msgstr "Slet fra PDA"
+
+#: ../email/email_conduit.c:815
+msgid "File on PDA"
+msgstr "Fil på PDA"
+
+#. from_address entry
+#: ../email/email_conduit.c:822
+msgid "From:"
+msgstr "Fra:"
+
+#. sendmail entry
+#: ../email/email_conduit.c:831
+msgid "Sendmail command:"
+msgstr "Kommando for sendmail:"
+
+#. receive_action option menu
+#: ../email/email_conduit.c:841
+msgid "Receive Action:"
+msgstr "Modtag handling:"
+
+#: ../email/email_conduit.c:844
+msgid "Copy from Inbox"
+msgstr "Kopiér fra indbakke"
+
+#: ../email/email_conduit.c:846
+msgid "Delete from Inbox"
+msgstr "Slet fra indbakke"
+
+# Jeg tror det handler om at spejle indbakken, altså:
+# Spejl indbakke
+#: ../email/email_conduit.c:848
+msgid "Mirror Inbox"
+msgstr "Spejlindbakke"
+
+#. mbox_file entry
+#: ../email/email_conduit.c:856
+msgid "Copy mail from:"
+msgstr "Kopiér e-post fra:"
+
+#: ../email/email_conduit.c:859
+msgid "Select a file"
+msgstr "Vælg en fil"
+
+#: ../expense/expense_conduit.c:252
+msgid "Unknown Currency Symbol"
+msgstr "Ukendt valutasymbol"
+
+#: ../expense/expense_conduit.c:298 ../expense/expense_conduit.c:300
+msgid "No dir specified. Please run expense conduit capplet first."
+msgstr "Intet katalog angivet. Venligst kør udgift-conduit cappleten først."
+
+#: ../expense/expense_conduit.c:487
+msgid "Day/Month/Year"
+msgstr "dag/måned/år"
+
+#: ../expense/expense_conduit.c:488
+msgid "Month/Day/Year"
+msgstr "måned/dag/år"
+
+#: ../expense/expense_conduit.c:489
+msgid "Since 1970-01-01 (in sec)"
+msgstr "Siden 1970-01-01 (i sekunder)"
+
+#: ../expense/expense_conduit.c:490
+msgid "Local format"
+msgstr "Lokalt format"
+
+#: ../expense/expense_conduit.c:499
+msgid "Simple"
+msgstr "Simpel"
+
+#: ../expense/expense_conduit.c:500
+msgid "Complex"
+msgstr "Komplekst"
+
+#: ../expense/expense_conduit.c:512
+msgid "Expense Directory:"
+msgstr "Udgiftskatalog:"
+
+#: ../expense/expense_conduit.c:513
+msgid "Directory Mode:"
+msgstr "Katalogtilstand:"
+
+#: ../expense/expense_conduit.c:514
+msgid "File Mode:"
+msgstr "Filtilstand:"
+
+#. set the date format
+#: ../expense/expense_conduit.c:535
+msgid "Date Format:"
+msgstr "Datoformat:"
+
+#. set the writeout format
+#: ../expense/expense_conduit.c:549
+msgid "Output Format:"
+msgstr "Udskrivningsformat:"
+
+#: ../memo_file/memo_file_conduit.c:1295
+msgid "Memos directory:"
+msgstr "Notitskatalog:"
+
+#: ../memo_file/memo_file_conduit.c:1296
+msgid "Ignore start:"
+msgstr "Ignorér start:"
+
+#: ../memo_file/memo_file_conduit.c:1297
+msgid "Ignore end:"
+msgstr "Ignorér slut:"
+
+#: ../memo_file/memo_file_conduit.c:1298
+msgid "Directory mode:"
+msgstr "Katalogtilstand:"
+
+#: ../memo_file/memo_file_conduit.c:1299
+msgid "Files mode:"
+msgstr "Filtilstand:"
+
+#: ../memo_file/memo_file_conduit.c:1300
+msgid "Secret files mode:"
+msgstr "Filtilstand for hemmelige filer:"
+
+#: ../memo_file/memo_file_conduit.c:1513 ../memo_file/memo_file_conduit.c:1515
+msgid "No dir specified. Please run memo_file conduit capplet first."
+msgstr "Intet katalog angivet. Venligst kør memo_file conduit cappleten først."
+
+#: ../time/time-conduit.c:105
+msgid "Please note, that PalmOS 3.3 can not properly set the time."
+msgstr "Bemærk venligst at PalmOS 3.3 ikke kan indstille tiden korrekt."
+
+#: ../time/time-conduit.c:179
+msgid "Unable to set time due to PalmOS 3.3"
+msgstr "Kan ikke indstille tiden på grund af PalmOS 3.3"

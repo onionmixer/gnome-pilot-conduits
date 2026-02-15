@@ -1,0 +1,213 @@
+# Serbian translation of gnome-pilot-conduits
+# Courtesy of Prevod.org team (http://www.prevod.org/) -- 2003.
+# 
+# This file is distributed under the same license as the gnome-pilot-conduits package.
+# 
+# Maintainer: Dejan Matijević <dejan@ns.sympatico.ca>
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-pilot-conduits\n"
+"POT-Creation-Date: 2003-07-16 12:44-0400\n"
+"PO-Revision-Date: 2003-07-14 08:28+0200\n"
+"Last-Translator: Dejan Matijević <dejan@ns.sympatico.ca>\n"
+"Language-Team: Serbian (sr) <serbiangnome-lista@nongnu.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: email/email_conduit.c:648
+msgid "Select an mbox file or an MH directory"
+msgstr "Odaberite mbox datoteku ili MH direktorijum"
+
+#. send_action option menu
+#: email/email_conduit.c:678
+msgid "Send Action"
+msgstr "Radnja slanja"
+
+#: email/email_conduit.c:681
+msgid "Delete from PDA"
+msgstr "Izbrišite sa PDA"
+
+#: email/email_conduit.c:686
+msgid "File on PDA"
+msgstr "Datoteka na PDA"
+
+#. from_address entry
+#: email/email_conduit.c:697
+msgid "From:"
+msgstr "Pošiljalac:"
+
+#. sendmail entry
+#: email/email_conduit.c:704
+msgid "Sendmail command"
+msgstr "Sendmail naredba"
+
+#. receive_action option menu
+#: email/email_conduit.c:711
+msgid "Receive Action"
+msgstr "Radnja primanja"
+
+#: email/email_conduit.c:714
+msgid "Copy from Inbox"
+msgstr "Kopirajte  iz sandučeta"
+
+#: email/email_conduit.c:719
+msgid "Delete from Inbox"
+msgstr "Uklonite iz sandučeta"
+
+#: email/email_conduit.c:724
+msgid "Mirror Inbox"
+msgstr "Okrenuto sanduče"
+
+#. mbox_file entry
+#: email/email_conduit.c:735
+msgid "Copy mail from"
+msgstr "Kopirajte obrazac za poštu"
+
+#: expense/expense_conduit.c:214
+msgid "Unknown Currency Symbol"
+msgstr "Nepoznata novčana oznaka"
+
+#: expense/expense_conduit.c:252 expense/expense_conduit.c:254
+msgid "No dir specified. Please run expense conduit capplet first."
+msgstr ""
+"Nije preciziran direktorijum.   Pokrenite prvo expense conduit capplet."
+
+#: expense/expense_conduit.c:407
+msgid "Day/Month/Year"
+msgstr "Dan/Mesec/Godina"
+
+#: expense/expense_conduit.c:408
+msgid "Month/Day/Year"
+msgstr "Mesec/Dan/Godina"
+
+#: expense/expense_conduit.c:409
+msgid "Since 1970-01-01 (in sec)"
+msgstr "Od 1970-01-01 (u sec)"
+
+#: expense/expense_conduit.c:410
+msgid "Local format"
+msgstr "Lokalni oblik"
+
+#: expense/expense_conduit.c:419
+msgid "Simple"
+msgstr "Jednostavno"
+
+#: expense/expense_conduit.c:420
+msgid "Complex"
+msgstr "Skupina"
+
+#: expense/expense_conduit.c:432
+msgid "Expense Directory"
+msgstr "Direktorijum izdataka"
+
+#: expense/expense_conduit.c:433
+msgid "Directory Mode"
+msgstr "Mod direktorijuma"
+
+#: expense/expense_conduit.c:434
+msgid "File Mode"
+msgstr "Mod datoteke"
+
+#. set the date format
+#: expense/expense_conduit.c:456
+msgid "Date Format"
+msgstr "Format datuma"
+
+#. set the writeout format
+#: expense/expense_conduit.c:475
+msgid "Output Format"
+msgstr "Format prosleđivanja"
+
+#: memo_file/memo_file_conduit.c:1234
+msgid "Memos directory:"
+msgstr "Direktorijum podsetaka:"
+
+#: memo_file/memo_file_conduit.c:1235
+msgid "Ignore start:"
+msgstr "Ignoriši početak:"
+
+#: memo_file/memo_file_conduit.c:1236
+msgid "Ignore end:"
+msgstr "Ignoriši kraj:"
+
+#: memo_file/memo_file_conduit.c:1237
+msgid "Directory mode:"
+msgstr "Mod direktorijuma:"
+
+#: memo_file/memo_file_conduit.c:1238
+msgid "Files mode:"
+msgstr "Mod datoteka:"
+
+#: memo_file/memo_file_conduit.c:1239
+msgid "Secret files mode:"
+msgstr "Mod tajnih datoteka:"
+
+#: memo_file/memo_file_conduit.c:1450 memo_file/memo_file_conduit.c:1452
+msgid "No dir specified. Please run memo_file conduit capplet first."
+msgstr ""
+"Nije preciziran direktorijum.  Pokrenite prvo memo_file conduit capplet."
+
+#: mal-conduit/src/mal-conduit.c:186
+msgid "Already synchronized today"
+msgstr "Već sinhronizovano danas"
+
+#: mal-conduit/src/mal-conduit.c:338
+msgid "Only sync MAL once a day"
+msgstr "Sinhronizujte MAL samo jednom dnevno"
+
+#: memo/memo-conduit-control-applet.c:135
+msgid "Eskil Heyn Olsen <deity@eskil.dk>"
+msgstr "Eskil Heyn Olsen <deity@eskil.dk>"
+
+#: memo/memo-conduit-control-applet.c:137
+msgid "Gpilotd memo conduit"
+msgstr "Gpilotd memo conduit"
+
+#: memo/memo-conduit-control-applet.c:138
+msgid "(C) 1998 the Free Software Foundation"
+msgstr "©1998 Zadužbina za Slobodni Softver"
+
+#: memo/memo-conduit-control-applet.c:140
+msgid "Configuration utility for the memo conduit.\n"
+msgstr "Konfiguracijski servis za memo conduit.\n"
+
+#: memo/memo-conduit-control-applet.c:141
+msgid "gnome-unknown.xpm"
+msgstr "gnome-nepoznat.xpm"
+
+#: memo/memo-conduit-control-applet.c:166
+msgid "Enabled"
+msgstr "Uključeno"
+
+#: memo/memo-conduit-control-applet.c:219
+msgid "Conduit state"
+msgstr "Oblik voda"
+
+#: memo/memo-conduit-control-applet.c:260
+#: memo/memo-conduit-control-applet.c:271
+msgid ""
+"No pilot configured, please choose the\n"
+"'Pilot Link Properties' capplet first."
+msgstr ""
+"Pilot nije podešen, posetite\n"
+"prvo 'Pilot Link Properties' capplet."
+
+#: memo/memo-conduit-control-applet.c:288
+#: memo/memo-conduit-control-applet.c:289
+msgid "Cannot initialze the GnomePilot Daemon"
+msgstr "Nomože da započne the GnomePilot Daemon"
+
+#: memo/memo-conduit-control-applet.c:295
+#: memo/memo-conduit-control-applet.c:296
+msgid "Cannot connect to the GnomePilot Daemon"
+msgstr "Nomože da priključi the GnomePilot Daemon"
+
+#: time/time-conduit.c:123
+msgid "Please note, that PalmOS 3.3 can not properly set the time."
+msgstr "Uzmite u obzir da PalmOS 3.3 ne može pravilno da podesi vreme."
+
+#: time/time-conduit.c:197
+msgid "Unable to set time due to PalmOS 3.3"
+msgstr "Nemože da podesi vreme zbog PalmOS 3.3"

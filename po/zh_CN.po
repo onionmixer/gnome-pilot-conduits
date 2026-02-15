@@ -1,0 +1,245 @@
+# gnome-pilot-conduits.
+# Copyright (C) 2004 Free Software Foundation, Inc.
+# This file is distributed under the same license as the PACKAGE package.
+# Li Shaojie <storm-119@163.com> , 2004
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-pilot-conduits\n"
+"Report-Msgid-Bugs-To: http://bugzilla.gnome.org/enter_bug.cgi?product=gnome-"
+"pilot-conduits&component=general\n"
+"POT-Creation-Date: 2009-12-14 20:24+0000\n"
+"PO-Revision-Date: 2010-02-21 18:19+0800\n"
+"Last-Translator: Eleanor Chen <chenyueg@gmail.com>\n"
+"Language-Team: zh_CN <i18n-translation@lists.linux.net.cn>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../email/email_conduit.c:757
+msgid "Select an mbox file or an MH directory"
+msgstr "选择一个 mbox 文件或者一个 MH 目录"
+
+#. send_action option menu
+#: ../email/email_conduit.c:787
+msgid "Send Action:"
+msgstr "发送动作："
+
+#: ../email/email_conduit.c:791
+msgid "Delete from PDA"
+msgstr "从 PDA 上删除"
+
+#: ../email/email_conduit.c:796
+msgid "File on PDA"
+msgstr "PDA 上的文件"
+
+#. from_address entry
+#: ../email/email_conduit.c:807
+msgid "From:"
+msgstr "来自："
+
+#. sendmail entry
+#: ../email/email_conduit.c:815
+msgid "Sendmail command:"
+msgstr "Sendmail 命令："
+
+#. receive_action option menu
+#: ../email/email_conduit.c:823
+msgid "Receive Action:"
+msgstr "接收动作："
+
+#: ../email/email_conduit.c:827
+msgid "Copy from Inbox"
+msgstr "从收件箱里复制"
+
+#: ../email/email_conduit.c:832
+msgid "Delete from Inbox"
+msgstr "从收件箱里删除"
+
+#: ../email/email_conduit.c:837
+msgid "Mirror Inbox"
+msgstr "镜像收件箱"
+
+#. mbox_file entry
+#: ../email/email_conduit.c:848
+msgid "Copy mail from:"
+msgstr "复制邮件从："
+
+#: ../expense/expense_conduit.c:218
+msgid "Unknown Currency Symbol"
+msgstr "未知货币符号"
+
+#: ../expense/expense_conduit.c:264 ../expense/expense_conduit.c:266
+msgid "No dir specified. Please run expense conduit capplet first."
+msgstr "没有指定目录。请先运行 expense 管道程序。"
+
+#: ../expense/expense_conduit.c:453
+msgid "Day/Month/Year"
+msgstr "日/月/年"
+
+#: ../expense/expense_conduit.c:454
+msgid "Month/Day/Year"
+msgstr "月/日/年"
+
+#: ../expense/expense_conduit.c:455
+msgid "Since 1970-01-01 (in sec)"
+msgstr "从 1970-01-01 (秒)"
+
+#: ../expense/expense_conduit.c:456
+msgid "Local format"
+msgstr "本地格式"
+
+#: ../expense/expense_conduit.c:465
+msgid "Simple"
+msgstr "简单"
+
+#: ../expense/expense_conduit.c:466
+msgid "Complex"
+msgstr "复杂"
+
+#: ../expense/expense_conduit.c:478
+msgid "Expense Directory:"
+msgstr "费用目录："
+
+#: ../expense/expense_conduit.c:479
+msgid "Directory Mode:"
+msgstr "目录模式："
+
+#: ../expense/expense_conduit.c:480
+msgid "File Mode:"
+msgstr "文件模式："
+
+#. set the date format
+#: ../expense/expense_conduit.c:502
+msgid "Date Format:"
+msgstr "日期格式："
+
+#. set the writeout format
+#: ../expense/expense_conduit.c:522
+msgid "Output Format:"
+msgstr "输出格式："
+
+#: ../memo_file/memo_file_conduit.c:1253
+msgid "Memos directory:"
+msgstr "备忘录目录："
+
+#: ../memo_file/memo_file_conduit.c:1254
+msgid "Ignore start:"
+msgstr "忽略开始："
+
+#: ../memo_file/memo_file_conduit.c:1255
+msgid "Ignore end:"
+msgstr "忽略结束："
+
+#: ../memo_file/memo_file_conduit.c:1256
+msgid "Directory mode:"
+msgstr "目录模式："
+
+#: ../memo_file/memo_file_conduit.c:1257
+msgid "Files mode:"
+msgstr "文件模式："
+
+#: ../memo_file/memo_file_conduit.c:1258
+msgid "Secret files mode:"
+msgstr "机密文件模式："
+
+#: ../memo_file/memo_file_conduit.c:1470 ../memo_file/memo_file_conduit.c:1472
+msgid "No dir specified. Please run memo_file conduit capplet first."
+msgstr "没有指定目录。请先运行 memo_file 管道程序。"
+
+#: ../mal-conduit/src/mal-conduit.c:146
+msgid "Already synchronized today"
+msgstr "今天已经同步"
+
+#: ../mal-conduit/src/mal-conduit.c:298
+msgid "Only sync MAL once a day"
+msgstr "每天仅同步 MAL 一次"
+
+#: ../mal-conduit/src/mal-conduit-capplet.c:118
+#: ../memo/memo-conduit-control-applet.c:135
+msgid "Eskil Heyn Olsen <deity@eskil.dk>"
+msgstr "Eskil Heyn Olsen <deity@eskil.dk>"
+
+#: ../mal-conduit/src/mal-conduit-capplet.c:120
+msgid "Gnome Pilot MAL conduit"
+msgstr "Gnome Pilot MAL conduit"
+
+#: ../mal-conduit/src/mal-conduit-capplet.c:121
+msgid "(C) 1999 the Free Software Foundation"
+msgstr "(C) 1999 the Free Software Foundation"
+
+#: ../mal-conduit/src/mal-conduit-capplet.c:123
+msgid ""
+"Configuration utility for the MAL conduit.\n"
+"MAL is the Mobile Application Link protocol, see www.mobilelink.org for more."
+msgstr ""
+"MAL conduit 的配置工具。\n"
+"MAL 是移动应用程序连接协议，参考 www.mobilelink.org 以获取更多信息。"
+
+#: ../mal-conduit/src/mal-conduit-capplet.c:126
+#: ../memo/memo-conduit-control-applet.c:141
+msgid "gnome-unknown.xpm"
+msgstr "gnome-unknown.xpm"
+
+#: ../mal-conduit/src/mal-conduit-capplet.c:153
+#: ../memo/memo-conduit-control-applet.c:166
+msgid "Enabled"
+msgstr "启用"
+
+#: ../mal-conduit/src/mal-conduit-capplet.c:206
+#: ../memo/memo-conduit-control-applet.c:219
+msgid "Conduit state"
+msgstr "管道状态"
+
+#: ../mal-conduit/src/mal-conduit-capplet.c:250
+#: ../mal-conduit/src/mal-conduit-capplet.c:265
+#: ../memo/memo-conduit-control-applet.c:260
+#: ../memo/memo-conduit-control-applet.c:271
+msgid ""
+"No pilot configured, please choose the\n"
+"'Pilot Link Properties' capplet first."
+msgstr ""
+"没有配置的 pilot，请先选择\n"
+"“Pilot 连接属性”程序。"
+
+#: ../mal-conduit/src/mal-conduit-capplet.c:271
+msgid "Not connected to the gnome-pilot daemon"
+msgstr "未连接到 gnome-pilot 守护程序"
+
+#: ../mal-conduit/src/mal-conduit-capplet.c:276
+msgid ""
+"An error occurred when trying to fetch\n"
+"pilot list from the gnome-pilot daemon"
+msgstr ""
+"从 gnome-pilot 搜狐进程获取\n"
+"pilot 里边时出错"
+
+#: ../memo/memo-conduit-control-applet.c:137
+msgid "Gpilotd memo conduit"
+msgstr "Gpilotd 备忘管道"
+
+#: ../memo/memo-conduit-control-applet.c:138
+msgid "(C) 1998 the Free Software Foundation"
+msgstr "(C) 1998 the Free Software Foundation"
+
+#: ../memo/memo-conduit-control-applet.c:140
+msgid "Configuration utility for the memo conduit.\n"
+msgstr "备忘管道配置工具。\n"
+
+#: ../memo/memo-conduit-control-applet.c:288
+#: ../memo/memo-conduit-control-applet.c:289
+msgid "Cannot initialze the GnomePilot Daemon"
+msgstr "不能初始化 GnomePilot 守护程序"
+
+#: ../memo/memo-conduit-control-applet.c:295
+#: ../memo/memo-conduit-control-applet.c:296
+msgid "Cannot connect to the GnomePilot Daemon"
+msgstr "不能连接到 GnomePilot 守护程序"
+
+#: ../time/time-conduit.c:123
+msgid "Please note, that PalmOS 3.3 can not properly set the time."
+msgstr "请注意，PalmOS 3.3 不能正确设置时间。"
+
+#: ../time/time-conduit.c:197
+msgid "Unable to set time due to PalmOS 3.3"
+msgstr "由于是 PalmOS 3.3 不能设置时间"

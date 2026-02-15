@@ -1,0 +1,212 @@
+# Portuguese translation for gnome-pilot-conduits
+# Copyright (C) 2000, 2003 gnome-pilot-conduits
+# Distributed under the same licence as the gnome-pilot-conduits package
+# Duarte Loreto <happyguy_pt@hotmail.com>, 2003.
+# Carlos Morgado <chbm@chbm.nu>, 2000.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 2.4\n"
+"POT-Creation-Date: 2003-07-16 12:44-0400\n"
+"PO-Revision-Date: 2003-05-24 17:20+0000\n"
+"Last-Translator: Duarte Loreto <happyguy_pt@hotmail.com>\n"
+"Language-Team: Portuguese <gnome_pt@yahoogroups.com>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: email/email_conduit.c:648
+msgid "Select an mbox file or an MH directory"
+msgstr "Seleccione um ficheiro mbox ou um directório MH"
+
+#. send_action option menu
+#: email/email_conduit.c:678
+msgid "Send Action"
+msgstr "Enviar Acção"
+
+#: email/email_conduit.c:681
+msgid "Delete from PDA"
+msgstr "Apagar do PDA"
+
+#: email/email_conduit.c:686
+msgid "File on PDA"
+msgstr "Ficheiro no PDA"
+
+#. from_address entry
+#: email/email_conduit.c:697
+msgid "From:"
+msgstr "De:"
+
+#. sendmail entry
+#: email/email_conduit.c:704
+msgid "Sendmail command"
+msgstr "Comando Sendmail"
+
+#. receive_action option menu
+#: email/email_conduit.c:711
+msgid "Receive Action"
+msgstr "Receber Acção"
+
+#: email/email_conduit.c:714
+msgid "Copy from Inbox"
+msgstr "Copiar da Caixa Entrada"
+
+#: email/email_conduit.c:719
+msgid "Delete from Inbox"
+msgstr "Apagar da Caixa Entrada"
+
+#: email/email_conduit.c:724
+msgid "Mirror Inbox"
+msgstr "Replicar Caixa Entrada"
+
+#. mbox_file entry
+#: email/email_conduit.c:735
+msgid "Copy mail from"
+msgstr "Copiar correio de"
+
+#: expense/expense_conduit.c:214
+msgid "Unknown Currency Symbol"
+msgstr "Símbolo Moeda Desconhecido"
+
+#: expense/expense_conduit.c:252 expense/expense_conduit.c:254
+msgid "No dir specified. Please run expense conduit capplet first."
+msgstr ""
+"Nenhum directório especificado. Execute primeiro a capplet conduta despesas."
+
+#: expense/expense_conduit.c:407
+msgid "Day/Month/Year"
+msgstr "Dia/Mês/Ano"
+
+#: expense/expense_conduit.c:408
+msgid "Month/Day/Year"
+msgstr "Mês/Dia/Ano"
+
+#: expense/expense_conduit.c:409
+msgid "Since 1970-01-01 (in sec)"
+msgstr "Desde 1970-01-01 (em segundos)"
+
+#: expense/expense_conduit.c:410
+msgid "Local format"
+msgstr "Formato local"
+
+#: expense/expense_conduit.c:419
+msgid "Simple"
+msgstr "Simples"
+
+#: expense/expense_conduit.c:420
+msgid "Complex"
+msgstr "Complexo"
+
+#: expense/expense_conduit.c:432
+msgid "Expense Directory"
+msgstr "Directório Despesas"
+
+#: expense/expense_conduit.c:433
+msgid "Directory Mode"
+msgstr "Modo Directório"
+
+#: expense/expense_conduit.c:434
+msgid "File Mode"
+msgstr "Modo Ficheiros"
+
+#. set the date format
+#: expense/expense_conduit.c:456
+msgid "Date Format"
+msgstr "Formato Data"
+
+#. set the writeout format
+#: expense/expense_conduit.c:475
+msgid "Output Format"
+msgstr "Formato Saída"
+
+#: memo_file/memo_file_conduit.c:1234
+msgid "Memos directory:"
+msgstr "Directório memos:"
+
+#: memo_file/memo_file_conduit.c:1235
+msgid "Ignore start:"
+msgstr "Ignorar início:"
+
+#: memo_file/memo_file_conduit.c:1236
+msgid "Ignore end:"
+msgstr "Ignorar fim:"
+
+#: memo_file/memo_file_conduit.c:1237
+msgid "Directory mode:"
+msgstr "Modo directório:"
+
+#: memo_file/memo_file_conduit.c:1238
+msgid "Files mode:"
+msgstr "Modo ficheiros:"
+
+#: memo_file/memo_file_conduit.c:1239
+msgid "Secret files mode:"
+msgstr "Modo ficheiros secretos:"
+
+#: memo_file/memo_file_conduit.c:1450 memo_file/memo_file_conduit.c:1452
+msgid "No dir specified. Please run memo_file conduit capplet first."
+msgstr ""
+"Nenhum directório especificado. Execute primeiro a capplet conduta memo_file."
+
+#: mal-conduit/src/mal-conduit.c:186
+msgid "Already synchronized today"
+msgstr "Já sincronizou hoje"
+
+#: mal-conduit/src/mal-conduit.c:338
+msgid "Only sync MAL once a day"
+msgstr "Apenas sincronizar MAL uma vez por dia"
+
+#: memo/memo-conduit-control-applet.c:135
+msgid "Eskil Heyn Olsen <deity@eskil.dk>"
+msgstr "Eskil Heyn Olsen <deity@eskil.dk>"
+
+#: memo/memo-conduit-control-applet.c:137
+msgid "Gpilotd memo conduit"
+msgstr "Conduta memos Gpilotd"
+
+#: memo/memo-conduit-control-applet.c:138
+msgid "(C) 1998 the Free Software Foundation"
+msgstr "(C) 1998 a Free Software Foundation"
+
+#: memo/memo-conduit-control-applet.c:140
+msgid "Configuration utility for the memo conduit.\n"
+msgstr "Utilitário de configuração para a conduta memos.\n"
+
+#: memo/memo-conduit-control-applet.c:141
+msgid "gnome-unknown.xpm"
+msgstr "gnome-unknown.xpm"
+
+#: memo/memo-conduit-control-applet.c:166
+msgid "Enabled"
+msgstr "Activa"
+
+#: memo/memo-conduit-control-applet.c:219
+msgid "Conduit state"
+msgstr "Estado conduta"
+
+#: memo/memo-conduit-control-applet.c:260
+#: memo/memo-conduit-control-applet.c:271
+msgid ""
+"No pilot configured, please choose the\n"
+"'Pilot Link Properties' capplet first."
+msgstr ""
+"Nenhuma pilot configurada, seleccione\n"
+"primeiro a capplet 'Propriedades Ligação Pilot'."
+
+#: memo/memo-conduit-control-applet.c:288
+#: memo/memo-conduit-control-applet.c:289
+msgid "Cannot initialze the GnomePilot Daemon"
+msgstr "Incapaz de inicializar o Daemon GnomePilot"
+
+#: memo/memo-conduit-control-applet.c:295
+#: memo/memo-conduit-control-applet.c:296
+msgid "Cannot connect to the GnomePilot Daemon"
+msgstr "Incapaz de se ligar ao Daemon GnomePilot"
+
+#: time/time-conduit.c:123
+msgid "Please note, that PalmOS 3.3 can not properly set the time."
+msgstr "Note que o PalmOS 3.3 não é capaz de definir a hora correctamente."
+
+#: time/time-conduit.c:197
+msgid "Unable to set time due to PalmOS 3.3"
+msgstr "Incapaz de definir a hora devido ao PalmOS 3.3"

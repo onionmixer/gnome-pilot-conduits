@@ -1,0 +1,516 @@
+2026-02-15
+	* .gitignore: added for autotools build artifacts, configure
+	  output, generated conduit/spec files, gettext build outputs,
+	  and debian build artifacts
+
+2026-02-14  Port to GTK4 / GNOME 42 (version 4.0.1)
+
+	Build system and dependencies:
+	* configure.ac: bump version to 4.0.1
+	* configure.ac: require gtk4 >= 4.6, gnome-pilot-4.0 >= 4.0.0,
+	  libxml-2.0
+	* configure.ac: remove intltool, use native gettext via
+	  AM_GLIB_GNU_GETTEXT
+	* configure.ac: remove libgnome, libgnomeui, GConf dependencies
+
+	GTK4 widget API migration (all conduits):
+	* email/email_conduit.c: port UI to GTK4
+	* expense/expense_conduit.c: ditto
+	* memo_file/memo_file_conduit.c: ditto
+	* time/time-conduit.c: ditto
+	  - GtkTable replaced with GtkGrid (gtk_grid_new,
+	    gtk_grid_attach, gtk_grid_set_row_spacing,
+	    gtk_grid_set_column_spacing)
+	  - gtk_box_pack_start/end replaced with gtk_box_append
+	  - gtk_entry_get_text/set_text replaced with
+	    gtk_editable_get_text/set_text
+	  - gtk_label_set_xalign replacing deprecated alignment API
+	  - gtk_widget_set_margin_start for widget margins
+	  - gtk_button_set_label for button text
+
+	Email conduit GTK4-specific changes:
+	* email/email_conduit.c: replace GtkFileChooserDialog with
+	  GtkFileChooserNative (gtk_file_chooser_native_new,
+	  gtk_native_dialog_show)
+	* email/email_conduit.c: use gtk_widget_get_root for parent
+	  window access
+
+	Configuration system migration (all conduits):
+	* email/email_conduit.c: migrate from GConf/gnome-config to
+	  GKeyFile
+	* expense/expense_conduit.c: ditto
+	* memo_file/memo_file_conduit.c: ditto
+	* time/time-conduit.c: ditto
+	  - config path changed from ~/.gnome2/gnome-pilot.d/ to
+	    ~/.gnome-pilot/
+	  - automatic migration of old config files via migrate_conf()
+	  - uses g_key_file_get_string/set_string,
+	    g_key_file_load_from_file, g_key_file_to_data
+
+	Debian packaging:
+	* debian/control: require libgtk-4-dev (>= 4.6),
+	  gnome-pilot (>= 4.0.1), pilot-link (>= 0.13.1), gettext
+	* debian/control: remove libgnome-dev, libgnomeui-dev
+	* debian/compat: set debhelper compatibility level to 13
+	* debian/rules: add autoreconf override for configure.in
+	  to configure.ac copy
+
+	Documentation:
+	* NEWS: update for 4.0.1 release
+	* README: document GTK4 requirements, config migration,
+	  build instructions for Ubuntu 22.04+ / GNOME 42+
+
+2011-09-10  Matt Davey  <mcdavey@mrao.cam.ac.uk>
+	* configure.in: bump version to 2.91.93
+
+2011-09-10  Matt Davey  <mcdavey@mrao.cam.ac.uk>
+        * configure.in: Port to gtk3.  #654209
+        * email/email_conduit.c: ditto
+	* expense/expense_conduit.c: ditto
+	* memo_file/memo_file_conduit.c: ditto
+	* memo_file/memo_file_conduit.h: ditto
+	* time/time-conduit.c: ditto
+	* time/time-conduit.h: ditto
+ 
+
+2010-10-21  Matt Davey  <mcdavey@mrao.cam.ac.uk>
+        * configure.in: Add missing intltool config, so we ship
+		with the translations! #632025
+	* gnome-pilot-conduits 2.32.1 release
+	* post-release, bump version to 2.32.2
+
+2010-10-12  Matt Davey  <mcdavey@mrao.cam.ac.uk>
+        * configure.in: bump version to 2.32.1
+
+2010-10-12  Matt Davey  <mcdavey@mrao.cam.ac.uk>
+	* gnome-pilot-conduits 2.32.0 release
+	* README: remove reference to MAL conduit
+	* Avoid compiler warnings, so we can compile with -Werror -Wall
+	   email-conduit, expense-conduit, memo_file-conduit, time-conduit
+
+2010-10-10  Matt Davey  <mcdavey@mrao.cam.ac.uk>
+	* Remove all deprecated gtk symbols #594214
+	   email-conduit, expense-conduit, memo_file-conduit, time-conduit
+	* Remove obsolete memo-conduit (not memo_file-conduit)
+	* Migrate from ALL_LINGUAS to LINGUAS file:
+	* Add gnome-pilot-conduits.doap
+	* Add 'ro' to LINGUAS file
+	* Remove LIBGNOME and LIBGNOMEUI from configure.in
+
+2009-10-04  Mișu Moldovan  <dumol@gnome.ro>
+
+        * configure.in: Added 'ro' to ALL_LINGUAS.
+
+2010-09-29  Matt Davey  <mcdavey@mrao.cam.ac.uk>
+        * configure.in: bump version to 2.32.0
+	* .gitignore: added
+	* mal-conduit/: removed obsolete mal-conduit
+
+2009-01-08  Matt Davey  <mcdavey@mrao.cam.ac.uk>
+        * configure.in: bump version to 2.0.18
+
+2009-01-07  Matt Davey  <mcdavey@mrao.cam.ac.uk>
+	* NEWS: update for 2.0.17 release.
+
+2008-02-27  Matt Davey  <mcdavey@mrao.cam.ac.uk>
+	* configure.in: version 2.0.16
+	* NEWS: update for 2.0.16 release.
+
+2007-10-16  Matt Davey  <mcdavey@mrao.cam.ac.uk>
+
+	Replace md5 implementation in mal-conduit with a version
+	provided by pilot-link that is compatible with the GPL.
+
+        * mal-conduit/mal/common/md5.c: removed
+        * mal-conduit/mal/common/md5.h: removed
+        * mal-conduit/mal/common/AGDigest.c: use pilot-link
+	           MD5 implementation. #478123
+        * mal-conduit/mal/common/AGMD5.c: use pilot-link
+	           MD5 implementation. #478123
+        * mal-conduit/mal/common/Makefile.am: removed md5.[ch]
+
+
+2007-10-14  Yannig Marchegay  <yannig@marchegay.org>
+
+	* configure.in: Added 'oc' to ALL_LINGUAS.
+
+2007-07-27  Raivis Dejus  <orvils@gmail.com>
+
+        * configure.in: Added Latvian Translation.
+
+2006-12-25  Pema Geyleg  <pema.geyleg@gmail.com>
+
+	* configure.in: Added 'dz' to ALL_LINGUAS.
+
+2006-11-22  Matt Davey  <mcdavey@mrao.cam.ac.uk>
+	* 2.0.15 release
+	* configure.in: update version to '2.0.15'
+	* Updated NEWS file.
+
+2006-09-06  Matt Davey  <mcdavey@mrao.cam.ac.uk>
+	* 2.0.14 release
+	* configure.in: update version to '2.0.14'
+	* Updated NEWS file.
+
+2006-08-12  Matt Davey  <mcdavey@mrao.cam.ac.uk>
+	* configure.in: update version to '2.0.14pre5'
+
+	Add missing files for 'make dist' target.
+
+	* Makefile.am: added conduit.mk
+	* mal-conduit/mal/client/unix/Makefile.am: added malsync.h
+
+2006-08-07  Matt Davey  <mcdavey@mrao.cam.ac.uk>
+	* mal-conduit/mal/client/unix/malsync.h: added, to
+	  split out definition of PalmSyncInfo structure.  Previously
+	  malsync.c and mal-conduit.c had disagreed on the structure.
+	* mal-conduit/mal/client/unix/malsync.c,
+	  mal-conduit/src/mal-conduit.c: remove definition of PalmSyncInfo
+	* mal-conduit/mal/client/unix/malsync.c: pass uint32, not long,
+	  to getPalmDatabaseCreationInfo.  In readDeviceUserConfig32,
+	  don't free pi_buf too early.
+	* conduit.mk: added dependency on 'Makefile', to pick up changes
+	  to prefix.
+	* email/email_conduit.c: initialise more fields in Mail struct
+	  to prevent valgrind warnings.
+	
+
+2006-07-10  Chao-Hsiung Liao  <j_h_liau@yahoo.com.tw>
+
+	* configure.in: Add "zh_HK" to ALL_LINGUAS.
+	
+2006-06-18  Matt Davey  <mcdavey@mrao.cam.ac.uk>
+	* mal-conduit/src/mal-conduit-capplet.c: fix typo in message string.
+		#313931
+
+2006-06-18  Matt Davey  <mcdavey@mrao.cam.ac.uk>
+	* email/email_conduit.c: Fix a couple of bugs in the porting to
+	pilot-link 0.12.0 (dlp_ReadAppPreference and dlp_WriteRecord don't
+	use pi_buffers).
+
+	* expense/expense_conduit.c: fix for #311072, based on patch
+	  supplied by Mark Adams.  Avoids crashes due to bad directory
+	  names being supplied.  Should be doing more work in the capplet
+	  really.
+	
+	* expense/expense_conduit.c: make fields[] static, not global.  Fix for #322894.
+	* memo_file/memo_file_conduit.c: as above.  Fix for #322894.
+
+	* expense/expense_conduit.c: HIG: line labels up correctly.
+	* memo_file/memo_file_conduit.c: as above.
+	* email/email_conduit.c: as above.
+
+	* mal-conduit/src/Makefile.am: fix typo, so .conduit file gets cleaned.
+	* time/time.conduit.in: fix typo in library location string.
+
+2006-04-18  Kjartan Maraas  <kmaraas@gnome.org>
+
+	* configure.in: Remove the old no_NO entry
+	* po/no.po: And the translation
+
+2005-12-16  Alexander Shopov  <ash@contact.bg>
+
+	* configure.in: Added "bg" (Bulgarian) to ALL_LINGUAS
+
+2005-11-03  JP Rosevear  <jpr@novell.com>
+
+	Based on work by Dave Malcolm and Veerapuram Varadhan
+	
+	* configure.in: check for the pilot-link version
+
+2005-09-04  Alessio Frusciante  <algol@firenze.linux.it>
+
+	* configure.in: Added "it" (Italian) to ALL_LINGUAS.
+
+2005-09-01  Pawan Chitrakar  <pchitrakar@gmail.com>
+
+	* configure.in: Added ne in ALL_LINGUAS
+
+2005-08-10  JP Rosevear  <jpr@novell.com>
+
+	* configure.in: load conduit rule
+
+	* conduit.mk (%.conduit): new rule for creating .conduit files
+
+2005-04-04  JP Rosevear  <jpr@ximian.com>
+
+	* configure.in: bump version and g-p requirement
+
+2005-04-01  Steve Murphy  <murf@e-tools.com>
+
+        * configure.in: Added "rw" to ALL_LINGUAS.
+
+2005-04-01  Adi Attar  <aattar@cvs.gnome.org>
+
+	* configure.in: Added "xh" to ALL_LINGUAS.
+
+2004-09-11  Abel Cheung  <maddog@linux.org.hk>
+
+	* configure.in: Added "mk" "ml" "pa" "zh_CN" to ALL_LINGUAS.
+
+2004-09-03  JP Rosevear  <jpr@novell.com>
+
+	* configure.in: bump version, gnome-pilot requirement
+
+2004-09-02  Kjartan Maraas  <kmaraas@gnome.org>
+
+	* configure.in: Add «nb» to ALL_LINGUAS.
+
+2004-04-28  Adam Weinberger  <adamw@gnome.org>
+
+	* configure.in: Added en_CA to ALL_LINGUAS.
+
+2004-04-10  Gareth Owen  <gowen72@yahoo.com>
+
+	* confiugre.in: Added en_GB to ALL_LINGUAS
+
+2004-02-09  Robert Sedak  <robert.sedak@sk.htnet.hr>
+
+        * configure.in: Added "hr" (Croatian) to ALL_LINGUAS.
+
+2003-08-20  Hasbullah Bin Pit <sebol@ikhlas.com>
+                                                                                
+        * configure.in: Added 'ms' (Malay) to ALL_LINGUAS.
+
+2003-05-19  JP Rosevear  <jpr@ximian.com>
+
+	* configure.in: bump version
+
+2003-05-16  Danilo Šegan  <dsegan@gmx.net>
+
+	* configure.in: Added "sr" and "sr@Latn" to ALL_LINGUAS.
+
+2003-05-05  JP Rosevear  <jpr@ximian.com>
+
+	* configure.in: bump version
+
+2003-05-02  JP Rosevear  <jpr@ximian.com>
+
+	* configure.in: bump version
+
+2003-04-28  JP Rosevear  <jpr@ximian.com>
+
+	* configure.in: bump version
+
+2003-04-14  JP Rosevear  <jpr@ximian.com>
+
+	* configure.in: bump version
+	
+2003-04-14  JP Rosevear  <jpr@ximian.com>
+
+	* configure.in: bump version
+
+2003-03-24  JP Rosevear  <jpr@ximian.com>
+
+	* configure.in: bump version
+
+2003-03-19  JP Rosevear  <jpr@ximian.com>
+
+	* configure.in: bump version
+
+2003-03-17  Pablo Saratxaga  <pablo@mandrakesoft.com>
+
+	* configure.in: Added Vietnamese (vi) to ALL_LINGUAS
+
+2003-03-12  JP Rosevear  <jpr@ximian.com>
+
+	* configure.in: bump version
+
+2003-03-06  Gil "Dolfin" Osher <dolfin@rpg.org.il>
+
+	* configure.in: Added "he" to ALL_LINGUAS.
+
+2003-03-03  Dmitry G. Mastrukov  <dmitry@taurussoft.org>
+
+	* configure.in: Added Belarusian to ALL_LINGUAS.
+
+2003-02-26  Miloslav Trmac  <mitr@volny.cz>
+
+	* configure.in: Added cs (Czech) to ALL_LINGUAS
+
+2003-02-07  JP Rosevear  <jpr@ximian.com>
+
+	* configure.in: bump version to 2.0.0
+
+2003-01-26  Chris Toshok  <toshok@ximian.com>
+
+	* Makefile.am (SUBDIRS): remove macros and intl.
+
+	* configure.in: replace the old gnome1 checks with
+	PKG_CHECK_MODULES, switch from the AM_GNOME_GETTEXT macro to the
+	same scheme gnome-pilot uses, and drop macro/Makefile and
+	intl/Makefile from the AC_OUTPUT.
+
+	* autogen.sh: remove this with a gnome2 style autogen.sh.
+
+2002-09-16  JP Rosevear  <jpr@ximian.com>
+
+	* Makefile.am (SUBDIRS): add macros
+
+	* configure.in: Check for gnome-pilot 0.1.66
+
+2002-05-15  JP Rosevear  <jpr@ximian.com>
+
+	* configure.in: Bump version
+
+2002-04-25  JP Rosevear  <jpr@ximian.com>
+
+	* configure.in: check signal type for malsync
+
+2002-04-25  JP Rosevear  <jpr@ximian.com>
+
+	* memo_file_conduit.c (load_configuration): make sure the dir
+	defaults to the empty string at a minimum
+
+2002-04-25  JP Rosevear  <jpr@ximian.com>
+
+	* mal/client/unix/malsync.c: include <fcntl.h> header
+
+2001-12-03  Eskil Heyn Olsen  <eskil@eskil.dk>
+
+	* configure.in:
+	0.8
+
+2001-11-21  Eskil Heyn Olsen  <eskil@eskil.org>
+
+	* memo_file/memo_file_conduit.c: (nuke_backup),
+	(backup_directory),
+	(spool_records): Fixed some more stuff. Think the
+	memo_file_conduit should be fine again.
+
+2001-11-20  Eskil Heyn Olsen  <eskil@eskil.org>
+
+	* mal-conduit/mal/client/unix/malsync.c: (getUserConfig),
+	(cmdGOODBYE), (doClientProcessorLoop):
+	* mal-conduit/src/mal-conduit.c: (cmdTASK), (cmdITEM),
+	(synchronize), (load_config), (save_config),
+	(conduit_load_gpilot_conduit):
+	Ok, that was a lot of work for bad progress bars... But the mal
+	conduit now has the illusion of progress, in that it will display
+	messages from the MAL library and as much progress info as I seem
+	to be able to get.
+	
+	* memo_file/Makefile.am:
+	* memo_file/memo_file_conduit.c: (load_configuration),
+	(dupe_configuration), (save_configuration), (new_iterate_data),
+	(protect_name), (match_record_id), (newfilename), (category_path),
+	(generate_name), (idfile_name), (spool_foreach),
+	(backup_directory), (nuke_backup), (spool_records),
+	(destroy_records_foreach), (delete_records_foreach),
+	(purge_records_foreach), (iterate_foreach),
+	(create_deleted_record_foreach), (load_record), (load_categories),
+	(ignore_file_name), (load_records), (pre_sync), (match_record),
+	(store_remote), (archive_remote), (iterate), (iterate_specific),
+	(set_status), (set_pilot_id), (compare), (transmit),
+	(secret_toggled_cb), (createCfgWindow), (setOptionsCfg),
+	(readOptionsCfg), (create_settings_window), (display_settings),
+	(save_settings), (revert_settings), (conduit_get_gpilot_conduit),
+	(conduit_destroy_gpilot_conduit):
+	Doing a lot of work on the memo conduit, still need some more
+	before I can do another release.
+	
+	* time/time-conduit.c: (createCfgWindow):
+	Has a blurp about the dangers of the time conduit.
+
+2001-10-07  Eskil Heyn Olsen  <eskil@eskil.dk>
+
+	* configure.in:
+	prep for 0.8
+
+2001-10-07  Eskil Heyn Olsen  <eskil@eskil.dk>
+
+	* configure.in:
+	done for 0.7
+
+2001-10-08  Kjartan Maraas  <kmaraas@gnome.org>
+
+	* configure.in: Yoink it back.
+	
+2001-10-07  Eskil Heyn Olsen  <eskil@eskil.dk>
+
+	* configure.in:
+	Had to yoink nn from the lang list, since it borks make dist.
+
+2001-10-07  Abel Cheung <maddog@linux.org.hk>
+
+	* configure.in: Added "zh_TW" (traditional Chinese) to ALL_LINGUAS.
+
+2001-10-02  Eskil Heyn Olsen  <eskil@eskil.dk>
+
+	* NEWS:
+	* README:
+	blabla on the MAL conduit proxy yadayada
+
+2001-09-16  Eskil Heyn Olsen  <eskil@eskil.dk>
+	* Makefile.am:
+	* NEWS:
+	* configure.in:
+	* email/Makefile.am:
+	* expense/Makefile.am:
+	* expense/expense_conduit.c: (copy_from_pilot):
+	* gnome-pilot-conduits.spec.in:
+	* mal-conduit/mal/client/unix/malsync.c: (openUserConfigDatabase):
+	* mal-conduit/src/Makefile.am:
+	* mal-conduit/src/mal-conduit.c: (synchronize), (load_config),
+	(save_config), (createCfgWindow), (setOptionsCfg),
+	(readOptionsCfg), (revert_settings), (copy_from_pilot),
+	(conduit_load_gpilot_conduit), (conduit_destroy_gpilot_conduit):
+	* memo_file/Makefile.am:
+	* memo_file/memo_file_conduit.c: (load_configuration),
+	(copy_configuration), (dupe_configuration),
+	(destroy_configuration), (save_configuration), (new_iterate_data),
+	(protect_name), (match_record_id), (newfilename), (category_path),
+	(generate_name), (idfile_name), (spool_foreach),
+	(backup_directory), (nuke_backup), (spool_records),
+	(free_records_foreach), (destroy_records_foreach),
+	(delete_records_foreach), (purge_records_foreach),
+	(iterate_foreach), (create_deleted_record_foreach), (load_record),
+	(load_categories), (ignore_file_name), (free_str_foreach),
+	(free_loadinfo_foreach), (load_records), (pre_sync),
+	(match_record), (free_match), (archive_local), (store_remote),
+	(archive_remote), (iterate), (iterate_specific), (purge),
+	(set_status), (set_pilot_id), (compare), (compare_backup),
+	(free_transmit), (delete_all), (transmit), (insert_ignore_space),
+	(insert_numeric_callback), (secret_toggled_cb), (createCfgWindow),
+	(setOptionsCfg), (readOptionsCfg), (create_settings_window),
+	(display_settings), (save_settings), (revert_settings),
+	(conduit_get_gpilot_conduit), (conduit_destroy_gpilot_conduit):
+	* time/Makefile.am:
+	* time/time-conduit.c: (synchronize):
+	Mostly prettifying, added proxy support to mal conduit, some
+	bugfixes to reduce amount of crashes, yadayada.
+
+2001-08-02  Eskil Heyn Olsen  <eskil@eskil.dk>
+
+	* configure.in:
+	* gnome-pilot-conduits.spec.in:
+	Flipping to 0.7
+	
+2001-08-02  Eskil Heyn Olsen  <eskil@eskil.dk>
+
+	* gnome-pilot-conduits.spec.in:
+	Doing 0.6 release
+	
+2001-08-02  Eskil Heyn Olsen  <eskil@eskil.dk>
+
+	* configure.in:
+	* gnome-pilot-conduits.spec.in:
+	stuff for a new release...
+
+2001-07-05  Eskil Heyn Olsen  <eskil@eskil.dk>
+
+	* Makefile.am:
+	* autogen.sh:
+	* configure.in:
+	* expense/Makefile.am:
+	* gnome-pilot-conduits.spec.in:
+	Nuked the selfcontainment of mal-conduit
+
+2001-03-08  Christophe Merlet  <redfox@eikonex;org>
+
+	* */*.desktop: Updated/Added french translation.
+
+2001-03-01  JP Rosevear  <jpr@ximian.com>
+
+	* Moving non-essential conduits from gnome-pilot to here
+

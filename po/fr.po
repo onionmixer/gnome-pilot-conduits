@@ -1,0 +1,181 @@
+# French translation of gnome-pilot-conduits.
+# Copyright (C) 2001-2006 Free Software Foundation, Inc.
+# This file is distributed under the GNU General Public License Version 2.
+#
+# maintainer: Christophe Merlet (RedFox) <redfox@redfoxcenter.org>, 2001-2006.
+# Damien Durand <splinux@fedoraproject.org>, 2006.
+# Robert-André Mauchin <zebob.m@gmail.com>, 2006.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-pilot-conduits 2.0.14pre5\n"
+"Report-Msgid-Bugs-To: http://bugzilla.gnome.org/enter_bug.cgi?product=gnome-"
+"pilot-conduits&component=general\n"
+"POT-Creation-Date: 2010-10-10 21:55+0000\n"
+"PO-Revision-Date: 2006-08-26 15:06+0200\n"
+"Last-Translator: Robert-André Mauchin <zebob.m@gmail.com>\n"
+"Language-Team: GNOME French Team <gnomefr@traduc.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../email/email_conduit.c:68
+#, c-format
+msgid "Unable load key email-conduit/%s/sendmail: %s"
+msgstr "Impossible de charger la clé email-conduit/%s/sendmail : %s"
+
+#: ../email/email_conduit.c:76
+#, c-format
+msgid "Unable load key email-conduit/%s/send_action: %s"
+msgstr "Impossible de charger la clé email-conduit/%s/send_action : %s"
+
+#: ../email/email_conduit.c:87
+#, c-format
+msgid "Unable load key email-conduit/%s/receive_action: %s"
+msgstr "Impossible de charger la clé email-conduit/%s/receive_action : %s"
+
+#. send_action option menu
+#: ../email/email_conduit.c:806
+msgid "Send Action:"
+msgstr "Action d'envoi :"
+
+#: ../email/email_conduit.c:809
+msgid "Delete from PDA"
+msgstr "Supprimer du PDA"
+
+#: ../email/email_conduit.c:811
+msgid "File on PDA"
+msgstr "Fichier sur le PDA"
+
+#. from_address entry
+#: ../email/email_conduit.c:818
+msgid "From:"
+msgstr "De :"
+
+#. sendmail entry
+#: ../email/email_conduit.c:827
+msgid "Sendmail command:"
+msgstr "Commande sendmail :"
+
+#. receive_action option menu
+#: ../email/email_conduit.c:837
+msgid "Receive Action:"
+msgstr "Action de réception :"
+
+#: ../email/email_conduit.c:840
+msgid "Copy from Inbox"
+msgstr "Copier depuis la boîte de réception"
+
+#: ../email/email_conduit.c:842
+msgid "Delete from Inbox"
+msgstr "Supprimer de la boîte de réception"
+
+#: ../email/email_conduit.c:844
+msgid "Mirror Inbox"
+msgstr "Miroir de la boîte de réception"
+
+#. mbox_file entry
+#: ../email/email_conduit.c:852
+msgid "Copy mail from:"
+msgstr "Copier le courrier depuis :"
+
+#: ../email/email_conduit.c:855
+msgid "Select a file"
+msgstr "Sélectionner un fichier"
+
+#: ../expense/expense_conduit.c:251
+msgid "Unknown Currency Symbol"
+msgstr "Symbole monétaire inconnu"
+
+#: ../expense/expense_conduit.c:297 ../expense/expense_conduit.c:299
+msgid "No dir specified. Please run expense conduit capplet first."
+msgstr ""
+"Aucun répertoire spécifié. Veuillez exécuter la capplet de la conduite "
+"expense en premier."
+
+#: ../expense/expense_conduit.c:486
+msgid "Day/Month/Year"
+msgstr "Jour/Mois/Année"
+
+#: ../expense/expense_conduit.c:487
+msgid "Month/Day/Year"
+msgstr "Mois/Jour/Année"
+
+#: ../expense/expense_conduit.c:488
+msgid "Since 1970-01-01 (in sec)"
+msgstr "Depuis 01-01-1970 (en sec.)"
+
+#: ../expense/expense_conduit.c:489
+msgid "Local format"
+msgstr "Format local"
+
+#: ../expense/expense_conduit.c:498
+msgid "Simple"
+msgstr "Simple"
+
+#: ../expense/expense_conduit.c:499
+msgid "Complex"
+msgstr "Complexe"
+
+# FIXME
+#: ../expense/expense_conduit.c:511
+msgid "Expense Directory:"
+msgstr "Répertoire expense :"
+
+#: ../expense/expense_conduit.c:512
+msgid "Directory Mode:"
+msgstr "Mode répertoire :"
+
+#: ../expense/expense_conduit.c:513
+msgid "File Mode:"
+msgstr "Mode fichier :"
+
+#. set the date format
+#: ../expense/expense_conduit.c:534
+msgid "Date Format:"
+msgstr "Format de date :"
+
+#. set the writeout format
+#: ../expense/expense_conduit.c:548
+msgid "Output Format:"
+msgstr "Format de sortie :"
+
+#: ../memo_file/memo_file_conduit.c:1294
+msgid "Memos directory:"
+msgstr "Répertoire de mémos :"
+
+#: ../memo_file/memo_file_conduit.c:1295
+msgid "Ignore start:"
+msgstr "Ignorer le début :"
+
+#: ../memo_file/memo_file_conduit.c:1296
+msgid "Ignore end:"
+msgstr "Ignorer la fin :"
+
+#: ../memo_file/memo_file_conduit.c:1297
+msgid "Directory mode:"
+msgstr "Mode du répertoire :"
+
+#: ../memo_file/memo_file_conduit.c:1298
+msgid "Files mode:"
+msgstr "Mode des fichiers :"
+
+#: ../memo_file/memo_file_conduit.c:1299
+msgid "Secret files mode:"
+msgstr "Mode de fichier secret :"
+
+#: ../memo_file/memo_file_conduit.c:1512 ../memo_file/memo_file_conduit.c:1514
+msgid "No dir specified. Please run memo_file conduit capplet first."
+msgstr ""
+"Aucun répertoire spécifié. Veuillez exécuter la capplet de la conduite "
+"memo_file en premier."
+
+#: ../time/time-conduit.c:108
+msgid "Please note, that PalmOS 3.3 can not properly set the time."
+msgstr ""
+"Veuillez noter que PalmOS 3.3 ne peut pas définir l'heure correctement."
+
+#: ../time/time-conduit.c:182
+msgid "Unable to set time due to PalmOS 3.3"
+msgstr "Impossible de définir l'heure à cause de PalmOS 3.3"
+

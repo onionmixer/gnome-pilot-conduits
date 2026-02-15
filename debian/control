@@ -1,0 +1,16 @@
+Source: gnome-pilot-conduits
+Section: gnome
+Priority: optional
+Maintainer: onion <onionmixer@gmail.com>
+Build-Depends: debhelper (>= 13), dh-autoreconf, autotools-dev, pkg-config, bison,
+ pilot-link (>= 0.13.1), gnome-pilot (>= 4.0.1),
+ libgtk-4-dev (>= 4.6), libxml2-dev, gettext
+Standards-Version: 4.6.0
+
+Package: gnome-pilot-conduits
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, gnome-pilot (>= 4.0.1)
+Description: Additional conduits for gnome-pilot
+ gnome-pilot-conduits provides additional synchronization conduits
+ for the gnome-pilot PalmOS synchronization framework, including
+ email, expense, time, and memo file conduits.

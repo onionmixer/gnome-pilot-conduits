@@ -1,0 +1,245 @@
+# translation of lv.po to Latvian
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+#
+# Raivis Dejus <orvils@gmail.com>, 2007.
+# Ansis <ansisa@kernel.lv>, 2007.
+# Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011.
+msgid ""
+msgstr ""
+"Project-Id-Version: lv\n"
+"Report-Msgid-Bugs-To: http://bugzilla.gnome.org/enter_bug."
+"cgi?product=gnome-pilot-conduits&component=general\n"
+"POT-Creation-Date: 2010-10-10 21:55+0000\n"
+"PO-Revision-Date: 2011-04-18 23:07+0300\n"
+"Last-Translator: Rūdofls Mazurs <rudolfs.mazurs@gmail.com>\n"
+"Language-Team: Latvian <locale@laka.lv>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Lokalize 1.1\n"
+"Plural-Forms:  nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+
+#: ../email/email_conduit.c:68
+#, c-format
+msgid "Unable load key email-conduit/%s/sendmail: %s"
+msgstr "Nevarēja ielādēt atslēgu email-conduit/%s/sendmail: %s"
+
+#: ../email/email_conduit.c:76
+#, c-format
+msgid "Unable load key email-conduit/%s/send_action: %s"
+msgstr "Nevarēja ielādēt atslēgu email-conduit/%s/send_action: %s"
+
+#: ../email/email_conduit.c:87
+#, c-format
+msgid "Unable load key email-conduit/%s/receive_action: %s"
+msgstr "Nevarēja ielādēt atslēgu email-conduit/%s/receive_action: %s"
+
+#. send_action option menu
+#: ../email/email_conduit.c:806
+msgid "Send Action:"
+msgstr "Sūtīšanas darbība:"
+
+#: ../email/email_conduit.c:809
+msgid "Delete from PDA"
+msgstr "Izdzēst no PDA"
+
+#: ../email/email_conduit.c:811
+msgid "File on PDA"
+msgstr "Fails uz PDA"
+
+#. from_address entry
+#: ../email/email_conduit.c:818
+msgid "From:"
+msgstr "No:"
+
+#. sendmail entry
+#: ../email/email_conduit.c:827
+msgid "Sendmail command:"
+msgstr "Sendmail komanda:"
+
+#. receive_action option menu
+#: ../email/email_conduit.c:837
+msgid "Receive Action:"
+msgstr "Saņemšanas darbība:"
+
+#: ../email/email_conduit.c:840
+msgid "Copy from Inbox"
+msgstr "Kopēt no iesūtnes"
+
+#: ../email/email_conduit.c:842
+msgid "Delete from Inbox"
+msgstr "Dzēst no iesūtnes"
+
+#: ../email/email_conduit.c:844
+msgid "Mirror Inbox"
+msgstr "Spoguļot iesūtni"
+
+#. mbox_file entry
+#: ../email/email_conduit.c:852
+msgid "Copy mail from:"
+msgstr "Kopēt pastu no:"
+
+#: ../email/email_conduit.c:855
+msgid "Select a file"
+msgstr "Izvēlieties failu"
+
+#: ../expense/expense_conduit.c:251
+msgid "Unknown Currency Symbol"
+msgstr "Nezināms valūtas simbols"
+
+#: ../expense/expense_conduit.c:297 ../expense/expense_conduit.c:299
+msgid "No dir specified. Please run expense conduit capplet first."
+msgstr "Nav norādīta mape. Lūdzu, vispirms palaidiet expense conduit capplet."
+
+#: ../expense/expense_conduit.c:486
+msgid "Day/Month/Year"
+msgstr "Diena/Mēnesis/Gads"
+
+#: ../expense/expense_conduit.c:487
+msgid "Month/Day/Year"
+msgstr "Mēnesis/Diena/Gads"
+
+#: ../expense/expense_conduit.c:488
+msgid "Since 1970-01-01 (in sec)"
+msgstr "Kopš 1970-01-01(sekundēs)"
+
+#: ../expense/expense_conduit.c:489
+msgid "Local format"
+msgstr "Lokālais formāts"
+
+#: ../expense/expense_conduit.c:498
+msgid "Simple"
+msgstr "Vienkāršs"
+
+#: ../expense/expense_conduit.c:499
+msgid "Complex"
+msgstr "Sarežģīts"
+
+#: ../expense/expense_conduit.c:511
+msgid "Expense Directory:"
+msgstr "Izdevumu direktorija:"
+
+#: ../expense/expense_conduit.c:512
+msgid "Directory Mode:"
+msgstr "Direktorijas režīms:"
+
+#: ../expense/expense_conduit.c:513
+msgid "File Mode:"
+msgstr "Faila režīms:"
+
+#. set the date format
+#: ../expense/expense_conduit.c:534
+msgid "Date Format:"
+msgstr "Datuma formāts:"
+
+#. set the writeout format
+#: ../expense/expense_conduit.c:548
+msgid "Output Format:"
+msgstr "Izvades formāts:"
+
+#: ../memo_file/memo_file_conduit.c:1294
+msgid "Memos directory:"
+msgstr "Atgādinājumu direktorija:"
+
+#: ../memo_file/memo_file_conduit.c:1295
+msgid "Ignore start:"
+msgstr "Ignorēt startu:"
+
+#: ../memo_file/memo_file_conduit.c:1296
+msgid "Ignore end:"
+msgstr "Ignorēt beigas:"
+
+#: ../memo_file/memo_file_conduit.c:1297
+msgid "Directory mode:"
+msgstr "Direktorijas režīms:"
+
+#: ../memo_file/memo_file_conduit.c:1298
+msgid "Files mode:"
+msgstr "Failu režīms:"
+
+#: ../memo_file/memo_file_conduit.c:1299
+msgid "Secret files mode:"
+msgstr "Apslēpto failu režīms:"
+
+#: ../memo_file/memo_file_conduit.c:1512 ../memo_file/memo_file_conduit.c:1514
+msgid "No dir specified. Please run memo_file conduit capplet first."
+msgstr ""
+"Nav norādīta mape. Lūdzu, vispirms palaidiet memo_file conduit capplet."
+
+#: ../time/time-conduit.c:108
+msgid "Please note, that PalmOS 3.3 can not properly set the time."
+msgstr "Lūdzu ievērojiet, ka PalmOS 3.3 nav iespējams iestatīt precīzu laiku."
+
+#: ../time/time-conduit.c:182
+msgid "Unable to set time due to PalmOS 3.3"
+msgstr "Nav iespējams iestatīt laiku PalmOS 3.3"
+
+#~ msgid "Select an mbox file or an MH directory"
+#~ msgstr "Izvēlieties mbox failu vai arī MH direktoriju"
+
+#~ msgid "Already synchronized today"
+#~ msgstr "Jau sasinhronizēts šodien"
+
+#~ msgid "Only sync MAL once a day"
+#~ msgstr "Sinhronizēt MAL tikai vienreiz dienā"
+
+#~ msgid "Eskil Heyn Olsen <deity@eskil.dk>"
+#~ msgstr "Eskil Heyn Olsen <deity@eskil.dk>"
+
+#~ msgid "Gnome Pilot MAL conduit"
+#~ msgstr "Gnome Pilot MAL slēgums"
+
+#~ msgid "(C) 1999 the Free Software Foundation"
+#~ msgstr "(C) 1999 brīvās programmatūras fonds"
+
+#~ msgid ""
+#~ "Configuration utility for the MAL conduit.\n"
+#~ "MAL is the Mobile Application Link protocol, see www.mobilelink.org for "
+#~ "more."
+#~ msgstr ""
+#~ "Konfigurācijas utilīti MAL slēgumam.\n"
+#~ "MAL ir Mobilo Aplikāciju Sasaistes protokols, apskatiet www.mobilelink."
+#~ "org precīzākai informācijai."
+
+#~ msgid "gnome-unknown.xpm"
+#~ msgstr "gnome-unknown.xpm"
+
+#~ msgid "Enabled"
+#~ msgstr "Aktivizēts"
+
+#~ msgid "Conduit state"
+#~ msgstr "Slēguma stāvoklis"
+
+#~ msgid ""
+#~ "No pilot configured, please choose the\n"
+#~ "'Pilot Link Properties' capplet first."
+#~ msgstr ""
+#~ "Pilots nav nokonfigurēts, lūdzu izvēlieties\n"
+#~ "'Pilota saites parametrus; vispirms."
+
+#~ msgid "Not connected to the gnome-pilot daemon"
+#~ msgstr "Nav savienots ar gnome-pilot dēmonu"
+
+#~ msgid ""
+#~ "An error occurred when trying to fetch\n"
+#~ "pilot list from the gnome-pilot daemon"
+#~ msgstr ""
+#~ "Radās kļūda, kad mēģināja pārtvert\n"
+#~ "pilot sarakstu no gnome-pilot dēmona"
+
+#~ msgid "Gpilotd memo conduit"
+#~ msgstr "Gpilotd atgādinājumu slēgums"
+
+#~ msgid "(C) 1998 the Free Software Foundation"
+#~ msgstr "(C) 1998 brīvās programmatūras fonds"
+
+#~ msgid "Configuration utility for the memo conduit.\n"
+#~ msgstr "Konfigurācijas utilīts atgādinājumu slēgumam.\n"
+
+#~ msgid "Cannot initialze the GnomePilot Daemon"
+#~ msgstr "Nevar inicializēt GnomePilot dēmonu"
+
+#~ msgid "Cannot connect to the GnomePilot Daemon"
+#~ msgstr "Nevar pieslēgties GnomePilot dēmonam"

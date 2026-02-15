@@ -1,0 +1,79 @@
+Installation Instructions for GNOME Pilot Conduits 4.0.1
+========================================================
+
+Prerequisites
+-------------
+
+The following libraries and tools are required:
+
+  - GTK 4 (>= 4.6)
+  - libxml2
+  - gnome-pilot (>= 4.0.0)     — https://github.com/onionmixer/gnome-pilot
+  - pilot-link (>= 0.13.1)     — https://github.com/onionmixer/pilot-link
+  - pkg-config
+  - autoconf, automake, libtool
+  - bison
+  - gettext
+
+gnome-pilot (and its development files) must be installed before building
+this package.
+
+On Debian/Ubuntu, install all build dependencies with:
+
+    sudo apt install build-essential autoconf automake libtool pkg-config \
+        bison libgtk-4-dev libxml2-dev gettext gnome-pilot
+
+Building from Source
+--------------------
+
+  1. Generate the configure script (if building from git):
+
+        autoreconf -fi
+
+  2. Configure the build:
+
+        ./configure --prefix=/usr
+
+  3. Compile:
+
+        make
+
+  4. Install (may require root):
+
+        make install
+
+Building Debian/Ubuntu Packages
+-------------------------------
+
+  1. Install packaging tools:
+
+        sudo apt install debhelper dh-autoreconf devscripts
+
+  2. Ensure gnome-pilot .deb is installed first:
+
+        sudo dpkg -i gnome-pilot_4.0.1-1_*.deb
+
+  3. Build the .deb package:
+
+        dpkg-buildpackage -us -uc -b
+
+  4. Install the resulting package:
+
+        sudo dpkg -i ../gnome-pilot-conduits_4.0.1-1_*.deb
+        sudo apt -f install   # resolve any missing dependencies
+
+Installed Components
+--------------------
+
+  The following conduit shared libraries are installed under
+  /usr/lib/*/gnome-pilot/conduits/:
+
+    libemail_conduit.so         Email conduit
+    libexpense_conduit.so       Expense conduit
+    libmemo_file_conduit.so     Memo file conduit
+    libtime_conduit.so          Time synchronization conduit
+
+  Each conduit also installs a settings UI plugin under the same directory.
+
+  Configuration files are stored in ~/.gnome-pilot/ (migrated automatically
+  from ~/.gnome2/gnome-pilot.d/ on first run).

@@ -1,0 +1,250 @@
+# gnome-pilot-conduits ja.po.
+# Copyright (C) 1999-2004 Free Software Foundation, Inc.
+# Yuusuke Tahara <tahara@gnome.gr.jp>, 1999, 2000.
+# Takeshi Aihana <aihana@gnome.gr.jp>, 2001-2004.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-pilot-conduits HEAD\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2004-08-28 15:41+0900\n"
+"PO-Revision-Date: 2004-08-28 15:39+0900\n"
+"Last-Translator: Takeshi AIHANA <aihana@gnome.gr.jp>\n"
+"Language-Team: Japanese <gnome-translation@gnome.gr.jp>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: email/email_conduit.c:648
+msgid "Select an mbox file or an MH directory"
+msgstr "mbox ファイル/MH フォルダの選択"
+
+#. send_action option menu
+#: email/email_conduit.c:678
+msgid "Send Action"
+msgstr "操作の送信"
+
+#: email/email_conduit.c:681
+msgid "Delete from PDA"
+msgstr "PDA から削除"
+
+#: email/email_conduit.c:686
+msgid "File on PDA"
+msgstr "PDA のファイル"
+
+#. from_address entry
+#: email/email_conduit.c:697
+msgid "From:"
+msgstr "差出人:"
+
+#. sendmail entry
+#: email/email_conduit.c:704
+msgid "Sendmail command"
+msgstr "Sendmail コマンド"
+
+#. receive_action option menu
+#: email/email_conduit.c:711
+msgid "Receive Action"
+msgstr "操作の受信"
+
+#: email/email_conduit.c:714
+msgid "Copy from Inbox"
+msgstr "受信箱からコピー"
+
+#: email/email_conduit.c:719
+msgid "Delete from Inbox"
+msgstr "受信箱から削除"
+
+#: email/email_conduit.c:724
+msgid "Mirror Inbox"
+msgstr "受信箱のミラー"
+
+#. mbox_file entry
+#: email/email_conduit.c:735
+msgid "Copy mail from"
+msgstr "メールのコピー元"
+
+#: expense/expense_conduit.c:214
+msgid "Unknown Currency Symbol"
+msgstr "不明な通貨記号"
+
+#: expense/expense_conduit.c:252 expense/expense_conduit.c:254
+msgid "No dir specified. Please run expense conduit capplet first."
+msgstr ""
+"ディレクトリが指定されていません。まず最初に expense_conduit アプレットを起動"
+"して下さい。"
+
+#: expense/expense_conduit.c:407
+msgid "Day/Month/Year"
+msgstr "日/月/年"
+
+#: expense/expense_conduit.c:408
+msgid "Month/Day/Year"
+msgstr "月/日/年"
+
+#: expense/expense_conduit.c:409
+msgid "Since 1970-01-01 (in sec)"
+msgstr "1970年1月1日からの秒数"
+
+#: expense/expense_conduit.c:410
+msgid "Local format"
+msgstr "ローカル書式"
+
+#: expense/expense_conduit.c:419
+msgid "Simple"
+msgstr "シンプル"
+
+#: expense/expense_conduit.c:420
+msgid "Complex"
+msgstr "複雑"
+
+#: expense/expense_conduit.c:432
+msgid "Expense Directory"
+msgstr "支払いディレクトリ"
+
+#: expense/expense_conduit.c:433
+msgid "Directory Mode"
+msgstr "ディレクトリのモード"
+
+#: expense/expense_conduit.c:434
+msgid "File Mode"
+msgstr "ファイルのモード"
+
+#. set the date format
+#: expense/expense_conduit.c:456
+msgid "Date Format"
+msgstr "日付のフォーマット"
+
+#. set the writeout format
+#: expense/expense_conduit.c:475
+msgid "Output Format"
+msgstr "出力フォーマット"
+
+#: memo_file/memo_file_conduit.c:1237
+msgid "Memos directory:"
+msgstr "ディレクトリ:"
+
+#: memo_file/memo_file_conduit.c:1238
+msgid "Ignore start:"
+msgstr "起動を無視:"
+
+#: memo_file/memo_file_conduit.c:1239
+msgid "Ignore end:"
+msgstr "終了を無視:"
+
+#: memo_file/memo_file_conduit.c:1240
+msgid "Directory mode:"
+msgstr "ディレクトリのモード:"
+
+#: memo_file/memo_file_conduit.c:1241
+msgid "Files mode:"
+msgstr "ファイルのモード:"
+
+#: memo_file/memo_file_conduit.c:1242
+msgid "Secret files mode:"
+msgstr "隠すファイルのモード:"
+
+#: memo_file/memo_file_conduit.c:1453 memo_file/memo_file_conduit.c:1455
+msgid "No dir specified. Please run memo_file conduit capplet first."
+msgstr ""
+"ディレクトリが指定されていません。まず最初に memo_file_condit アプレットを起"
+"動して下さい。"
+
+#: mal-conduit/src/mal-conduit.c:186
+msgid "Already synchronized today"
+msgstr "今日は既に MAL を同期しています"
+
+#: mal-conduit/src/mal-conduit.c:338
+msgid "Only sync MAL once a day"
+msgstr "一日に一度だけ MAL を同期する"
+
+#: mal-conduit/src/mal-conduit-capplet.c:118
+#: memo/memo-conduit-control-applet.c:135
+msgid "Eskil Heyn Olsen <deity@eskil.dk>"
+msgstr "Eskil Heyn Olsen <deity@eskil.dk>"
+
+#: mal-conduit/src/mal-conduit-capplet.c:120
+msgid "Gnome Pilot MAL conduit"
+msgstr "GNOME パイロット MAL コンジット"
+
+#: mal-conduit/src/mal-conduit-capplet.c:121
+msgid "(C) 1999 the Free Software Foundation"
+msgstr "(C) 1999 the Free Software Foundation"
+
+#: mal-conduit/src/mal-conduit-capplet.c:123
+msgid ""
+"Configuration utility for the MAL conduit.\n"
+"MAL is the Mobile Application Link protocol, see www.mobilelink.org for more."
+msgstr ""
+"MAL コンジット用の設定ツールです。\n"
+"MAL はモバイル・アプリケーション・プロトコルの略称です。詳細は http://www."
+"mobilelink.org をご覧下さい。"
+
+#: mal-conduit/src/mal-conduit-capplet.c:126
+#: memo/memo-conduit-control-applet.c:141
+msgid "gnome-unknown.xpm"
+msgstr "gnome-unknown.xpm"
+
+#: mal-conduit/src/mal-conduit-capplet.c:153
+#: memo/memo-conduit-control-applet.c:166
+msgid "Enabled"
+msgstr "有効"
+
+#: mal-conduit/src/mal-conduit-capplet.c:206
+#: memo/memo-conduit-control-applet.c:219
+msgid "Conduit state"
+msgstr "コンジットの状態"
+
+#: mal-conduit/src/mal-conduit-capplet.c:250
+#: mal-conduit/src/mal-conduit-capplet.c:265
+#: memo/memo-conduit-control-applet.c:260
+#: memo/memo-conduit-control-applet.c:271
+msgid ""
+"No pilot configured, please choose the\n"
+"'Pilot Link Properties' capplet first."
+msgstr ""
+"パイロットが設定されていません。\n"
+"まず最初に\n"
+"'GNOME パイロット・アプレット' を選択して下さい。"
+
+#: mal-conduit/src/mal-conduit-capplet.c:271
+msgid "Not connected to the gnome-pilot daemon"
+msgstr "GNOME パイロット・デーモン (gpilotd) に接続していません"
+
+#: mal-conduit/src/mal-conduit-capplet.c:276
+msgid ""
+"An error occured when trying to fetch\n"
+"pilot list from the gnome-pilot daemon"
+msgstr ""
+"GNOME パイロット・デーモン (gpilotd) から\n"
+"パイロット一覧を取得する際にエラーが発生しました"
+
+#: memo/memo-conduit-control-applet.c:137
+msgid "Gpilotd memo conduit"
+msgstr "Gpilotd メモ・コンジット"
+
+#: memo/memo-conduit-control-applet.c:138
+msgid "(C) 1998 the Free Software Foundation"
+msgstr "(C) 1998 the Free Software Foundation"
+
+#: memo/memo-conduit-control-applet.c:140
+msgid "Configuration utility for the memo conduit.\n"
+msgstr "メモ・コンジットの設定ツールです。\n"
+
+#: memo/memo-conduit-control-applet.c:288
+#: memo/memo-conduit-control-applet.c:289
+msgid "Cannot initialze the GnomePilot Daemon"
+msgstr "GNOME パイロット・デーモン (gpilotd) を初期化できません"
+
+#: memo/memo-conduit-control-applet.c:295
+#: memo/memo-conduit-control-applet.c:296
+msgid "Cannot connect to the GnomePilot Daemon"
+msgstr "GNOME パイロット・デーモン (gpilotd) に接続できません"
+
+#: time/time-conduit.c:123
+msgid "Please note, that PalmOS 3.3 can not properly set the time."
+msgstr "PalmOS 3.3 は時刻の設定をサポートしていない点に注意して下さい。"
+
+#: time/time-conduit.c:197
+msgid "Unable to set time due to PalmOS 3.3"
+msgstr "PalmOS 3.3 のため時刻を設定できません"

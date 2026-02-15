@@ -1,0 +1,408 @@
+# Copyright (C) 2001-2002 Free Software Foundation, Inc.
+# -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+# Aktualną wersję tego pliku możesz odnaleźć w repozytorium cvs.gnome.pl
+# (:pserver:anonymous@cvs.gnome.pl:/home/cvs, puste hasło)
+# Jeśli masz jakiekolwiek uwagi odnoszące się do tłumaczenia lub chcesz
+# pomóc w jego rozwijaniu i pielęgnowaniu, napisz do nas na adres:
+# translators@gnome.pl
+# -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-pilot\n"
+"POT-Creation-Date: 2003-08-13 12:18+0200\n"
+"PO-Revision-Date: 2002-06-02 12:11+0100\n"
+"Last-Translator: GNOME PL Team\n"
+"Language-Team: Polish <translators@gnome.pl>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Report-Msgid-Bugs-To: \n"
+
+#: email/email_conduit.c:1
+msgid "Select an mbox file or an MH directory"
+msgstr "Wybierz plik skrzynki pocztowej lub katalog MH"
+
+#. send_action option menu
+#: email/email_conduit.c:1
+msgid "Send Action"
+msgstr "Operacja przesyłania"
+
+#: email/email_conduit.c:1
+msgid "Delete from PDA"
+msgstr "Usuń z PDA"
+
+#: email/email_conduit.c:1
+msgid "File on PDA"
+msgstr "Plik na PDA"
+
+#. from_address entry
+#: email/email_conduit.c:1
+msgid "From:"
+msgstr "Od:"
+
+#. sendmail entry
+#: email/email_conduit.c:1
+msgid "Sendmail command"
+msgstr "Polecenie Sendmaila"
+
+#. receive_action option menu
+#: email/email_conduit.c:1
+msgid "Receive Action"
+msgstr "Operacja pobierania"
+
+#: email/email_conduit.c:1
+msgid "Copy from Inbox"
+msgstr "Kopiowanie do Skrzynki"
+
+#: email/email_conduit.c:1
+msgid "Delete from Inbox"
+msgstr "Usuwanie ze skrzynki"
+
+#: email/email_conduit.c:1
+msgid "Mirror Inbox"
+msgstr "Kopia lokalna skrzynki"
+
+#. mbox_file entry
+#: email/email_conduit.c:1
+msgid "Copy mail from"
+msgstr "Kopiowanie poczty od"
+
+#: expense/expense_conduit.c:1
+msgid "Unknown Currency Symbol"
+msgstr "Nieznany symbol waluty"
+
+#: expense/expense_conduit.c:1
+msgid "No dir specified. Please run expense conduit capplet first."
+msgstr ""
+"Nie określono katalogu. Uruchom najpierw aplet przesyłacza dla wydatków."
+
+#: expense/expense_conduit.c:1
+msgid "Day/Month/Year"
+msgstr "Dzień/Miesiąc/Rok"
+
+#: expense/expense_conduit.c:1
+msgid "Month/Day/Year"
+msgstr "Miesiąc/Dzień/Rok"
+
+#: expense/expense_conduit.c:1
+msgid "Since 1970-01-01 (in sec)"
+msgstr "Czas od 1970-01-01 (w sekundach)"
+
+#: expense/expense_conduit.c:1
+msgid "Local format"
+msgstr "Format lokalny"
+
+#: expense/expense_conduit.c:1
+msgid "Simple"
+msgstr "Prosty"
+
+#: expense/expense_conduit.c:1
+msgid "Complex"
+msgstr "Złożony"
+
+#: expense/expense_conduit.c:1
+msgid "Expense Directory"
+msgstr "Katalog wydatków"
+
+#: expense/expense_conduit.c:1
+msgid "Directory Mode"
+msgstr "Tryb katalogu"
+
+#: expense/expense_conduit.c:1
+msgid "File Mode"
+msgstr "Tryb pliku"
+
+#. set the date format
+#: expense/expense_conduit.c:1
+msgid "Date Format"
+msgstr "Format daty"
+
+#. set the writeout format
+#: expense/expense_conduit.c:1
+msgid "Output Format"
+msgstr "Format wyjściowy"
+
+#: memo_file/memo_file_conduit.c:1
+msgid "Memos directory:"
+msgstr "Katalog notatek:"
+
+#: memo_file/memo_file_conduit.c:1
+msgid "Ignore start:"
+msgstr "Początek ignorowania:"
+
+#: memo_file/memo_file_conduit.c:1
+msgid "Ignore end:"
+msgstr "Koniec ignorowania:"
+
+#: memo_file/memo_file_conduit.c:1
+msgid "Directory mode:"
+msgstr "Tryb katalogu:"
+
+#: memo_file/memo_file_conduit.c:1
+msgid "Files mode:"
+msgstr "Tryb plików:"
+
+#: memo_file/memo_file_conduit.c:1
+msgid "Secret files mode:"
+msgstr "Tryb plików ukrytych:"
+
+#: memo_file/memo_file_conduit.c:1
+msgid "No dir specified. Please run memo_file conduit capplet first."
+msgstr "Nie określono katalogu. Uruchom najpierw aplet przesyłacza memo_file."
+
+#: mal-conduit/src/mal-conduit.c:1
+msgid "Already synchronized today"
+msgstr "Dzisiaj już synchronizowano"
+
+#: mal-conduit/src/mal-conduit.c:1
+msgid "Only sync MAL once a day"
+msgstr "Synchronizowanie POCZTY tylko raz na dzień"
+
+#: memo/memo-conduit-control-applet.c:1
+msgid "Eskil Heyn Olsen <deity@eskil.dk>"
+msgstr "Eskil Heyn Olsen <deity@eskil.dk>"
+
+#: memo/memo-conduit-control-applet.c:1
+msgid "Gpilotd memo conduit"
+msgstr "Połączenie memo dla demona Gpilotd"
+
+#: memo/memo-conduit-control-applet.c:1
+msgid "(C) 1998 the Free Software Foundation"
+msgstr "(C) 1998 the Free Software Foundation"
+
+#: memo/memo-conduit-control-applet.c:1
+msgid "Configuration utility for the memo conduit.\n"
+msgstr "Narzędzie konfiguracyjne dla przesyłacza memo.\n"
+
+#: memo/memo-conduit-control-applet.c:1
+msgid "gnome-unknown.xpm"
+msgstr "gnome-unknown.xpm"
+
+#: memo/memo-conduit-control-applet.c:1
+msgid "Enabled"
+msgstr "Włączono"
+
+#: memo/memo-conduit-control-applet.c:1
+msgid "Conduit state"
+msgstr "Stan połączenia"
+
+#: memo/memo-conduit-control-applet.c:1
+msgid ""
+"No pilot configured, please choose the\n"
+"'Pilot Link Properties' capplet first."
+msgstr ""
+"Nie skonfigurowano pilota, wybierz najpierw\n"
+"\"Właściwości połączenia pilota\"."
+
+#: memo/memo-conduit-control-applet.c:1
+msgid "Cannot initialze the GnomePilot Daemon"
+msgstr "Nie można zainicjować demona GnomePilot"
+
+#: memo/memo-conduit-control-applet.c:1
+msgid "Cannot connect to the GnomePilot Daemon"
+msgstr "Nie można połączyć się z demonem GnomePilot"
+
+#: time/time-conduit.c:1
+msgid "Please note, that PalmOS 3.3 can not properly set the time."
+msgstr "Zauważ, że PalmOS 3.3 nie potrafi poprawnie ustawić czasu."
+
+#: time/time-conduit.c:1
+msgid "Unable to set time due to PalmOS 3.3"
+msgstr "Nie można ustawić czasu gdyż PalmOS 3.3 tego nie potrafi"
+
+msgid "Synchronizing..."
+msgstr "Synchronizacja..."
+
+msgid "%s Synchronizing"
+msgstr "%s Synchronizacja"
+
+msgid "%s Synchronizing : %s"
+msgstr "%s Synchronizacja : %s"
+
+msgid "Not connected. Please restart daemon."
+msgstr "Nie połączono. Uruchom ponownie demona."
+
+msgid ""
+"Not connected to gpilotd.\n"
+"Please restart daemon."
+msgstr ""
+"Nie połączono z demonem gpilotd.\n"
+"Uruchom ponownie demona."
+
+msgid "installing \"%s\""
+msgstr "Instalowanie \"%s\""
+
+msgid "Gnome Pilot Applet"
+msgstr "Pilot GNOME - aplet"
+
+msgid "(C) 2000 Free Software Foundation "
+msgstr "(C) 2000 the Free Software Foundation"
+
+msgid "Restore..."
+msgstr "Przywróć..."
+
+msgid "Conduit Settings..."
+msgstr "Ustawienia połączenia..."
+
+msgid "Pilot Link Settings..."
+msgstr "Ustawienia połączenia pilota..."
+
+msgid "Properties..."
+msgstr "Właściwości..."
+
+msgid "About..."
+msgstr "Informacje o..."
+
+msgid "Choose Pilot"
+msgstr "Wybierz pilota"
+
+msgid "Applet options"
+msgstr "Opcje apletu"
+
+msgid "Restore Pilot"
+msgstr "Przywróć pilota"
+
+msgid "Pilot ID"
+msgstr "Identyfikator pilota"
+
+msgid "Synchronize"
+msgstr "Synchronizuj"
+
+msgid "Copy to pilot"
+msgstr "Kopiuj do pilota"
+
+msgid "Merge from pilot"
+msgstr "Dograj z pilota"
+
+msgid "Merge to pilot"
+msgstr "Dograj do pilota"
+
+msgid "Error loading pilot state, aborting"
+msgstr "Błąd przy odczytywaniu stanu pilota, rezygnacja"
+
+msgid "Pilot Settings"
+msgstr "Ustawienia pilota"
+
+msgid "UserName"
+msgstr "Nazwa użytkownika"
+
+msgid "Delete"
+msgstr "Usuń"
+
+msgid "Pilots"
+msgstr "Piloty"
+
+msgid "Speed"
+msgstr "Szybkość"
+
+msgid "Devices"
+msgstr "Urządzenia"
+
+msgid "User Name"
+msgstr "Nazwa użytkownika"
+
+msgid "get from pilot"
+msgstr "pobierz z pilota"
+
+msgid "send to pilot"
+msgstr "wyślij do pilota"
+
+msgid "Pilot Name"
+msgstr "Nazwa pilota"
+
+msgid "Choose Device"
+msgstr "Wybierz urządzenie"
+
+msgid "Gnome Pilot Settings"
+msgstr "Ustawienia pilota Gnome"
+
+msgid "Pilot "
+msgstr "Pilot "
+
+msgid "Edit this pilot..."
+msgstr "Zmodyfikuj tego pilota..."
+
+msgid "Delete this pilot"
+msgstr "Usuń tego pilota"
+
+msgid "Backup options"
+msgstr "Opcje kopii zapasowych"
+
+msgid "Not connected to the gnome-pilot daemon"
+msgstr "Brak połączenia z demonem GnomePilot"
+
+msgid "file"
+msgstr "plik"
+
+msgid "delete"
+msgstr "usuń"
+
+msgid "mbox file"
+msgstr "plik skrzynki"
+
+msgid "(C) 1999 the Free Software Foundation"
+msgstr "(C) 1999 the Free Software Foundation"
+
+msgid "Expense options"
+msgstr "Opcje wydatków"
+
+msgid "Installing %s..."
+msgstr "Instalowanie %s..."
+
+msgid "Installing %s failed"
+msgstr "Instalowanie %s zakończone niepowodzeniem"
+
+msgid "Installing to %s:\n"
+msgstr "Instalowanie do %s:\n"
+
+msgid "Could not open device %s (%s): reason: \"%s\"."
+msgstr "Nie można otworzyć urządzenia %s (%s): przyczyna: \"%s\"."
+
+msgid ""
+"GnomePilot could not open device %s (%s).\n"
+"Reason: \"%s\"."
+msgstr ""
+"Nie można otworzyć urządzenia %s (%s).\n"
+"Przyczyna: \"%s\"."
+
+msgid "Sync continues"
+msgstr "Kontynuowanie synchronizacji"
+
+msgid "Copying to pilot..."
+msgstr "Kopiowanie do pilota..."
+
+msgid "Copying from pilot..."
+msgstr "Kopiowanie z pilota..."
+
+msgid "Synchronization ended"
+msgstr "Synchronizacja została zakończona"
+
+msgid "Synchronizing %s\n"
+msgstr "Synchronizacja %s\n"
+
+msgid "(unknown DB)"
+msgstr "(Nieznana baza danych)"
+
+msgid "ID for the pilot"
+msgstr "ID dla pilota"
+
+msgid "Install file"
+msgstr "Zainstaluj plik"
+
+msgid "Restore directory"
+msgstr "Przywróć katalog"
+
+msgid "Username to set"
+msgstr "Nazwa użytkownika do ustawienia"
+
+msgid "(C) 1998 Eskil Heyn Olsen"
+msgstr "(C) 1998 Eskil Heyn Olsen"
+
+msgid "Ready to Synchronize"
+msgstr "Gotowy do synchronizacji"
+
+msgid "Host ID"
+msgstr "ID komputera"
+
+msgid "User Configuration"
+msgstr "Konfiguracja użytkownika"

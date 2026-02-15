@@ -1,0 +1,245 @@
+# Përkthimi i mesazheve të gnome-pilot-conduits në shqip
+# This file is distributed under the same license as the gnome-pilot-conduits package.
+# Copyright (C) 2004 Free Software Foundation, Inc.
+# Laurent Dhima <laurenti@alblinux.net>, 2004.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-pilot-conduits HEAD\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2004-09-08 03:49+0200\n"
+"PO-Revision-Date: 2004-09-08 11:56+0200\n"
+"Last-Translator: Laurent Dhima <laurenti@alblinux.net>\n"
+"Language-Team: Albanian <gnome-albanian-perkthyesit@lists.sourceforge.net>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: email/email_conduit.c:648
+msgid "Select an mbox file or an MH directory"
+msgstr "Zgjidh një file mbox apo directory MH"
+
+#. send_action option menu
+#: email/email_conduit.c:678
+msgid "Send Action"
+msgstr "Veprimi i Dërgimit"
+
+#: email/email_conduit.c:681
+msgid "Delete from PDA"
+msgstr "Elemino nga PDA"
+
+#: email/email_conduit.c:686
+msgid "File on PDA"
+msgstr "File në PDA"
+
+#. from_address entry
+#: email/email_conduit.c:697
+msgid "From:"
+msgstr "Nga:"
+
+#. sendmail entry
+#: email/email_conduit.c:704
+msgid "Sendmail command"
+msgstr "Komanda Sendmail"
+
+#. receive_action option menu
+#: email/email_conduit.c:711
+msgid "Receive Action"
+msgstr "Veprimi i marrjes"
+
+#: email/email_conduit.c:714
+msgid "Copy from Inbox"
+msgstr "Kopjo nga Inbox"
+
+#: email/email_conduit.c:719
+msgid "Delete from Inbox"
+msgstr "Elemino nga Inbox"
+
+#: email/email_conduit.c:724
+msgid "Mirror Inbox"
+msgstr "Krijo një Mirror të Inbox"
+
+#. mbox_file entry
+#: email/email_conduit.c:735
+msgid "Copy mail from"
+msgstr "Kopjo mail nga"
+
+#: expense/expense_conduit.c:214
+msgid "Unknown Currency Symbol"
+msgstr "Simbol monedhe e panjohur"
+
+#: expense/expense_conduit.c:252 expense/expense_conduit.c:254
+msgid "No dir specified. Please run expense conduit capplet first."
+msgstr "Nuk është përcaktuar asnjë dir. Ju lutem ekzekutoni instrumentin expense conduit fillimisht."
+
+#: expense/expense_conduit.c:407
+msgid "Day/Month/Year"
+msgstr "Dita/Muaji/Viti"
+
+#: expense/expense_conduit.c:408
+msgid "Month/Day/Year"
+msgstr "Muaji/Dita/Viti"
+
+#: expense/expense_conduit.c:409
+msgid "Since 1970-01-01 (in sec)"
+msgstr "Që nga 1970-01-01 (në sek)"
+
+#: expense/expense_conduit.c:410
+msgid "Local format"
+msgstr "Formati Lokal"
+
+#: expense/expense_conduit.c:419
+msgid "Simple"
+msgstr "E thjeshtë"
+
+#: expense/expense_conduit.c:420
+msgid "Complex"
+msgstr "Komplekse"
+
+#: expense/expense_conduit.c:432
+msgid "Expense Directory"
+msgstr "Directory e shpenzimit"
+
+#: expense/expense_conduit.c:433
+msgid "Directory Mode"
+msgstr "Modaliteti i Directory"
+
+#: expense/expense_conduit.c:434
+msgid "File Mode"
+msgstr "Modaliteti i File"
+
+#. set the date format
+#: expense/expense_conduit.c:456
+msgid "Date Format"
+msgstr "Formati i datës"
+
+#. set the writeout format
+#: expense/expense_conduit.c:475
+msgid "Output Format"
+msgstr "Formati i Rezultatit"
+
+#: memo_file/memo_file_conduit.c:1237
+msgid "Memos directory:"
+msgstr "Directory e memorjeve:"
+
+#: memo_file/memo_file_conduit.c:1238
+msgid "Ignore start:"
+msgstr "Shpërfill nisjen:"
+
+#: memo_file/memo_file_conduit.c:1239
+msgid "Ignore end:"
+msgstr "Shpërfill fundin:"
+
+#: memo_file/memo_file_conduit.c:1240
+msgid "Directory mode:"
+msgstr "Modaliteti Directory:"
+
+#: memo_file/memo_file_conduit.c:1241
+msgid "Files mode:"
+msgstr "Modaliteti files:"
+
+#: memo_file/memo_file_conduit.c:1242
+msgid "Secret files mode:"
+msgstr "Modaliteti files sekretë:"
+
+#: memo_file/memo_file_conduit.c:1453 memo_file/memo_file_conduit.c:1455
+msgid "No dir specified. Please run memo_file conduit capplet first."
+msgstr "Nuk është specifikuar asnjë dir. Ju lutem zbatoni instrumentin kanalizues memo_file fillimisht."
+
+#: mal-conduit/src/mal-conduit.c:186
+msgid "Already synchronized today"
+msgstr "Sot është kryer sinkronizimi"
+
+#: mal-conduit/src/mal-conduit.c:338
+msgid "Only sync MAL once a day"
+msgstr "Vetëm sync MAL një herë në ditë"
+
+#: mal-conduit/src/mal-conduit-capplet.c:118
+#: memo/memo-conduit-control-applet.c:135
+msgid "Eskil Heyn Olsen <deity@eskil.dk>"
+msgstr "Eskil Heyn Olsen <deity@eskil.dk>"
+
+#: mal-conduit/src/mal-conduit-capplet.c:120
+msgid "Gnome Pilot MAL conduit"
+msgstr "Kanalizuesi Gnome Pilot MAL"
+
+#: mal-conduit/src/mal-conduit-capplet.c:121
+msgid "(C) 1999 the Free Software Foundation"
+msgstr "(C) 1999 the Free Software Foundation"
+
+#: mal-conduit/src/mal-conduit-capplet.c:123
+msgid ""
+"Configuration utility for the MAL conduit.\n"
+"MAL is the Mobile Application Link protocol, see www.mobilelink.org for more."
+msgstr ""
+"Instrument për konfigurimin e kanalizimit MAL.\n"
+"MAL është protokolli Mobile Application Link, shiko www.mobilelink.org për informacione të hollësishme."
+
+#: mal-conduit/src/mal-conduit-capplet.c:126
+#: memo/memo-conduit-control-applet.c:141
+msgid "gnome-unknown.xpm"
+msgstr "gnome-unknown.xpm"
+
+#: mal-conduit/src/mal-conduit-capplet.c:153
+#: memo/memo-conduit-control-applet.c:166
+msgid "Enabled"
+msgstr "Aktiv"
+
+#: mal-conduit/src/mal-conduit-capplet.c:206
+#: memo/memo-conduit-control-applet.c:219
+msgid "Conduit state"
+msgstr "Gjendja e kanalit"
+
+#: mal-conduit/src/mal-conduit-capplet.c:250
+#: mal-conduit/src/mal-conduit-capplet.c:265
+#: memo/memo-conduit-control-applet.c:260
+#: memo/memo-conduit-control-applet.c:271
+msgid ""
+"No pilot configured, please choose the\n"
+"'Pilot Link Properties' capplet first."
+msgstr ""
+"Nuk është konfiguruar asnjë pilot, ju lutem zgjidh\n"
+"instrumentin 'Pronësitë e lidhjes Pilot' fillimisht."
+
+#: mal-conduit/src/mal-conduit-capplet.c:271
+msgid "Not connected to the gnome-pilot daemon"
+msgstr "Asnjë lidhje me daemon gnome-pilot"
+
+#: mal-conduit/src/mal-conduit-capplet.c:276
+msgid ""
+"An error occured when trying to fetch\n"
+"pilot list from the gnome-pilot daemon"
+msgstr ""
+"Gabim gjatë përpjekjes për marrjen e\n"
+"listës së pilot nga daemon gnome-pilot"
+
+#: memo/memo-conduit-control-applet.c:137
+msgid "Gpilotd memo conduit"
+msgstr "Kanali Gpilotd memo"
+
+#: memo/memo-conduit-control-applet.c:138
+msgid "(C) 1998 the Free Software Foundation"
+msgstr "(C) 1998 the Free Software Foundation"
+
+#: memo/memo-conduit-control-applet.c:140
+msgid "Configuration utility for the memo conduit.\n"
+msgstr "Instrument konfigurimi për kanalizimin memo.\n"
+
+#: memo/memo-conduit-control-applet.c:288
+#: memo/memo-conduit-control-applet.c:289
+msgid "Cannot initialze the GnomePilot Daemon"
+msgstr "E pamundur nisja e GnomePilot Daemon"
+
+#: memo/memo-conduit-control-applet.c:295
+#: memo/memo-conduit-control-applet.c:296
+msgid "Cannot connect to the GnomePilot Daemon"
+msgstr "E apamundur lidhja me Daemon GnomePilot"
+
+#: time/time-conduit.c:123
+msgid "Please note, that PalmOS 3.3 can not properly set the time."
+msgstr "Ju lutem kujdes, ky PalmOS 3.3 nuk rregullon si duhet orën."
+
+#: time/time-conduit.c:197
+msgid "Unable to set time due to PalmOS 3.3"
+msgstr "I pamundur përcaktimi i orës për shkak të PalmOS 3.3"
+

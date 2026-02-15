@@ -1,0 +1,286 @@
+# translation of gnome-pilot-conduits to Kinyarwanda.
+# Copyright (C) 2005 Free Software Foundation, Inc.
+# This file is distributed under the same license as the gnome-pilot-conduits package.
+# Steve Murphy <murf@e-tools.com>, 2005
+# Steve performed initial rough translation from compendium built from translations provided by the following translators:
+# Philibert Ndandali  <ndandali@yahoo.fr>, 2005.
+# Viateur MUGENZI <muvia1@yahoo.fr>, 2005.
+# Noëlla Mupole <s24211045@tuks.co.za>, 2005.
+# Carole Karema <karemacarole@hotmail.com>, 2005.
+# JEAN BAPTISTE NGENDAHAYO <ngenda_denis@yahoo.co.uk>, 2005.
+# Augustin KIBERWA  <akiberwa@yahoo.co.uk>, 2005.
+# Donatien NSENGIYUMVA <ndonatienuk@yahoo.co.uk>, 2005..
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-pilot-conduits HEAD\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2005-04-01 14:50-0700\n"
+"PO-Revision-Date: 2005-03-31 20:55-0700\n"
+"Last-Translator: Steve Murphy <murf@e-tools.com>\n"
+"Language-Team: Kinyarwanda <translation-team-rw@lists.sourceforge.net>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"ULL NAME <EMAIL@ADDRESS>\n"
+
+#: email/email_conduit.c:648
+#, fuzzy
+msgid "Select an mbox file or an MH directory"
+msgstr "IDOSIYE Cyangwa bushyinguro"
+
+#. send_action option menu
+#: email/email_conduit.c:678
+msgid "Send Action"
+msgstr ""
+
+#: email/email_conduit.c:681
+#, fuzzy
+msgid "Delete from PDA"
+msgstr "Bivuye"
+
+#: email/email_conduit.c:686
+#, fuzzy
+msgid "File on PDA"
+msgstr "Idosiye ku"
+
+# sfx2/source\dialog\mailwindow.src:RID_MAIL_WINDOW.FT_MAILWIN_FROM.text
+#. from_address entry
+#: email/email_conduit.c:697
+msgid "From:"
+msgstr "Birava"
+
+#. sendmail entry
+#: email/email_conduit.c:704
+#, fuzzy
+msgid "Sendmail command"
+msgstr "Komandi:"
+
+#. receive_action option menu
+#: email/email_conduit.c:711
+msgid "Receive Action"
+msgstr ""
+
+#: email/email_conduit.c:714
+#, fuzzy
+msgid "Copy from Inbox"
+msgstr "Bivuye"
+
+#: email/email_conduit.c:719
+#, fuzzy
+msgid "Delete from Inbox"
+msgstr "Bivuye"
+
+#: email/email_conduit.c:724
+msgid "Mirror Inbox"
+msgstr ""
+
+#. mbox_file entry
+#: email/email_conduit.c:735
+#, fuzzy
+msgid "Copy mail from"
+msgstr "Ubutumwa Bivuye"
+
+#: expense/expense_conduit.c:214
+msgid "Unknown Currency Symbol"
+msgstr ""
+
+#: expense/expense_conduit.c:252 expense/expense_conduit.c:254
+#, fuzzy
+msgid "No dir specified. Please run expense conduit capplet first."
+msgstr "Gukoresha Itangira"
+
+#: expense/expense_conduit.c:407
+msgid "Day/Month/Year"
+msgstr ""
+
+#: expense/expense_conduit.c:408
+msgid "Month/Day/Year"
+msgstr ""
+
+#: expense/expense_conduit.c:409
+#, fuzzy
+msgid "Since 1970-01-01 (in sec)"
+msgstr "01 01 in isogonda"
+
+#: expense/expense_conduit.c:410
+#, fuzzy
+msgid "Local format"
+msgstr "Imiterere"
+
+# 5638
+#: expense/expense_conduit.c:419
+msgid "Simple"
+msgstr "Byoroheje"
+
+# scaddins/source\analysis\analysis_funcnames.src:RID_ANALYSIS_FUNCTION_NAMES.ANALYSIS_FUNCNAME_Complex.text
+#: expense/expense_conduit.c:420
+#, fuzzy
+msgid "Complex"
+msgstr "ITSINDA RY'IMIBARE C"
+
+#: expense/expense_conduit.c:432
+msgid "Expense Directory"
+msgstr ""
+
+#: expense/expense_conduit.c:433
+msgid "Directory Mode"
+msgstr ""
+
+#: expense/expense_conduit.c:434
+#, fuzzy
+msgid "File Mode"
+msgstr "Idosiye"
+
+#. set the date format
+#: expense/expense_conduit.c:456
+#, fuzzy
+msgid "Date Format"
+msgstr "Imiterere y'itariki"
+
+#. set the writeout format
+#: expense/expense_conduit.c:475
+msgid "Output Format"
+msgstr ""
+
+#: memo_file/memo_file_conduit.c:1237
+#, fuzzy
+msgid "Memos directory:"
+msgstr "bushyinguro"
+
+#: memo_file/memo_file_conduit.c:1238
+#, fuzzy
+msgid "Ignore start:"
+msgstr "Gutangira"
+
+#: memo_file/memo_file_conduit.c:1239
+#, fuzzy
+msgid "Ignore end:"
+msgstr "Impera"
+
+#: memo_file/memo_file_conduit.c:1240
+#, fuzzy
+msgid "Directory mode:"
+msgstr "Ubwoko"
+
+#: memo_file/memo_file_conduit.c:1241
+#, fuzzy
+msgid "Files mode:"
+msgstr "Ubwoko"
+
+#: memo_file/memo_file_conduit.c:1242
+#, fuzzy
+msgid "Secret files mode:"
+msgstr "Idosiye Ubwoko"
+
+#: memo_file/memo_file_conduit.c:1453 memo_file/memo_file_conduit.c:1455
+#, fuzzy
+msgid "No dir specified. Please run memo_file conduit capplet first."
+msgstr "Gukoresha Itangira"
+
+#: mal-conduit/src/mal-conduit.c:186
+#, fuzzy
+msgid "Already synchronized today"
+msgstr "UYUMUNSI"
+
+#: mal-conduit/src/mal-conduit.c:338
+#, fuzzy
+msgid "Only sync MAL once a day"
+msgstr "Rimwe a UMUNSI"
+
+#: mal-conduit/src/mal-conduit-capplet.c:118
+#: memo/memo-conduit-control-applet.c:135
+msgid "Eskil Heyn Olsen <deity@eskil.dk>"
+msgstr ""
+
+#: mal-conduit/src/mal-conduit-capplet.c:120
+msgid "Gnome Pilot MAL conduit"
+msgstr ""
+
+#: mal-conduit/src/mal-conduit-capplet.c:121
+#, fuzzy
+msgid "(C) 1999 the Free Software Foundation"
+msgstr "(C i"
+
+#: mal-conduit/src/mal-conduit-capplet.c:123
+#, fuzzy
+msgid ""
+"Configuration utility for the MAL conduit.\n"
+"MAL is the Mobile Application Link protocol, see www.mobilelink.org for more."
+msgstr "kugirango i ni i Porotokole www org kugirango Birenzeho"
+
+#: mal-conduit/src/mal-conduit-capplet.c:126
+#: memo/memo-conduit-control-applet.c:141
+#, fuzzy
+msgid "gnome-unknown.xpm"
+msgstr "Kitazwi XPM"
+
+#: mal-conduit/src/mal-conduit-capplet.c:153
+#: memo/memo-conduit-control-applet.c:166
+msgid "Enabled"
+msgstr "Bikora"
+
+#: mal-conduit/src/mal-conduit-capplet.c:206
+#: memo/memo-conduit-control-applet.c:219
+#, fuzzy
+msgid "Conduit state"
+msgstr "Leta"
+
+#: mal-conduit/src/mal-conduit-capplet.c:250
+#: mal-conduit/src/mal-conduit-capplet.c:265
+#: memo/memo-conduit-control-applet.c:260
+#: memo/memo-conduit-control-applet.c:271
+#, fuzzy
+msgid ""
+"No pilot configured, please choose the\n"
+"'Pilot Link Properties' capplet first."
+msgstr "Guhitamo Itangira"
+
+#: mal-conduit/src/mal-conduit-capplet.c:271
+#, fuzzy
+msgid "Not connected to the gnome-pilot daemon"
+msgstr "Kuri i"
+
+#: mal-conduit/src/mal-conduit-capplet.c:276
+#, fuzzy
+msgid ""
+"An error occured when trying to fetch\n"
+"pilot list from the gnome-pilot daemon"
+msgstr "Ikosa Ryari: Kuri Urutonde Bivuye i"
+
+#: memo/memo-conduit-control-applet.c:137
+#, fuzzy
+msgid "Gpilotd memo conduit"
+msgstr "Umwandikorusobe..."
+
+#: memo/memo-conduit-control-applet.c:138
+#, fuzzy
+msgid "(C) 1998 the Free Software Foundation"
+msgstr "(C i"
+
+#: memo/memo-conduit-control-applet.c:140
+#, fuzzy
+msgid "Configuration utility for the memo conduit.\n"
+msgstr "kugirango i Umwandikorusobe..."
+
+#: memo/memo-conduit-control-applet.c:288
+#: memo/memo-conduit-control-applet.c:289
+#, fuzzy
+msgid "Cannot initialze the GnomePilot Daemon"
+msgstr "i"
+
+#: memo/memo-conduit-control-applet.c:295
+#: memo/memo-conduit-control-applet.c:296
+#, fuzzy
+msgid "Cannot connect to the GnomePilot Daemon"
+msgstr "Kwihuza Kuri i"
+
+#: time/time-conduit.c:123
+#, fuzzy
+msgid "Please note, that PalmOS 3.3 can not properly set the time."
+msgstr "Impugukirwa 3. 3. OYA Gushyiraho i Igihe"
+
+#: time/time-conduit.c:197
+#, fuzzy
+msgid "Unable to set time due to PalmOS 3.3"
+msgstr "Kuri Gushyiraho Igihe Kuri 3. 3."

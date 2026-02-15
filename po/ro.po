@@ -1,0 +1,249 @@
+# Romanian translation for gnome-pilot-conduits
+# Copyright (c) 2007 Rosetta Contributors and Canonical Ltd 2007
+# This file is distributed under the same license as the gnome-pilot-conduits package.
+# Adi Roiban <adi@roiban.ro>, 2009.
+# Lucian Adrian Grijincu <lucian.grijincu@gmail.com>, 2009
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-pilot-conduits\n"
+"Report-Msgid-Bugs-To: http://bugzilla.gnome.org/enter_bug.cgi?product=gnome-"
+"pilot-conduits&component=general\n"
+"POT-Creation-Date: 2009-08-12 22:12+0000\n"
+"PO-Revision-Date: 2009-10-03 15:20+0300\n"
+"Last-Translator: Lucian Adrian Grijincu <lucian.grijincu@gmail.com>\n"
+"Language-Team: Romanian <ro@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2);;\n"
+"X-Generator: Virtaal 0.3.1\n"
+"X-Launchpad-Export-Date: 2009-09-29 19:12+0000\n"
+
+#: ../email/email_conduit.c:757
+msgid "Select an mbox file or an MH directory"
+msgstr "Alegeți un fișier mbox sau un director MH"
+
+#. send_action option menu
+#: ../email/email_conduit.c:787
+msgid "Send Action:"
+msgstr "Acțiune trimitere:"
+
+#: ../email/email_conduit.c:791
+msgid "Delete from PDA"
+msgstr "Șterge din PDA"
+
+#: ../email/email_conduit.c:796
+msgid "File on PDA"
+msgstr "Fișier pe PDA"
+
+#. from_address entry
+#: ../email/email_conduit.c:807
+msgid "From:"
+msgstr "Expeditor:"
+
+#. sendmail entry
+#: ../email/email_conduit.c:815
+msgid "Sendmail command:"
+msgstr "Comandă sendmail:"
+
+#. receive_action option menu
+#: ../email/email_conduit.c:823
+msgid "Receive Action:"
+msgstr "Acțiune primire:"
+
+#: ../email/email_conduit.c:827
+msgid "Copy from Inbox"
+msgstr "Copiază din Inbox"
+
+#: ../email/email_conduit.c:832
+msgid "Delete from Inbox"
+msgstr "Șterge din Inbox"
+
+#: ../email/email_conduit.c:837
+msgid "Mirror Inbox"
+msgstr "Oglindește Inbox"
+
+#. mbox_file entry
+#: ../email/email_conduit.c:848
+msgid "Copy mail from:"
+msgstr "Copiază poștă electronică din:"
+
+#: ../expense/expense_conduit.c:218
+msgid "Unknown Currency Symbol"
+msgstr "Simbol monedă necunoscut"
+
+#: ../expense/expense_conduit.c:264 ../expense/expense_conduit.c:266
+msgid "No dir specified. Please run expense conduit capplet first."
+msgstr "Nici un dosar specificat. Mai întâi rulați expense conduit capplet."
+
+#: ../expense/expense_conduit.c:453
+msgid "Day/Month/Year"
+msgstr "Zi/Lună/An"
+
+#: ../expense/expense_conduit.c:454
+msgid "Month/Day/Year"
+msgstr "Lună/Zi/An"
+
+#: ../expense/expense_conduit.c:455
+msgid "Since 1970-01-01 (in sec)"
+msgstr "Din 1970-01-01 (în sec)"
+
+#: ../expense/expense_conduit.c:456
+msgid "Local format"
+msgstr "Format local"
+
+#: ../expense/expense_conduit.c:465
+msgid "Simple"
+msgstr "Simplu"
+
+#: ../expense/expense_conduit.c:466
+msgid "Complex"
+msgstr "Complex"
+
+#: ../expense/expense_conduit.c:478
+msgid "Expense Directory:"
+msgstr "Director cheltuieli:"
+
+#: ../expense/expense_conduit.c:479
+msgid "Directory Mode:"
+msgstr "Mod Dosar:"
+
+#: ../expense/expense_conduit.c:480
+msgid "File Mode:"
+msgstr "Mod Fişier:"
+
+#. set the date format
+#: ../expense/expense_conduit.c:502
+msgid "Date Format:"
+msgstr "Format Dată:"
+
+#. set the writeout format
+#: ../expense/expense_conduit.c:522
+msgid "Output Format:"
+msgstr "Format Ieşire:"
+
+#: ../memo_file/memo_file_conduit.c:1253
+msgid "Memos directory:"
+msgstr "Dosar notiţe:"
+
+#: ../memo_file/memo_file_conduit.c:1254
+msgid "Ignore start:"
+msgstr "Ignoră început:"
+
+#: ../memo_file/memo_file_conduit.c:1255
+msgid "Ignore end:"
+msgstr "Ignoră sfârşit:"
+
+#: ../memo_file/memo_file_conduit.c:1256
+msgid "Directory mode:"
+msgstr "Mod dosar:"
+
+#: ../memo_file/memo_file_conduit.c:1257
+msgid "Files mode:"
+msgstr "Mod fişiere:"
+
+#: ../memo_file/memo_file_conduit.c:1258
+msgid "Secret files mode:"
+msgstr "Mod fişiere secrete:"
+
+#: ../memo_file/memo_file_conduit.c:1470 ../memo_file/memo_file_conduit.c:1472
+msgid "No dir specified. Please run memo_file conduit capplet first."
+msgstr "Nici un dosar specificat. Mai întâi rulați memo_file conduit capplet."
+
+#: ../mal-conduit/src/mal-conduit.c:146
+msgid "Already synchronized today"
+msgstr "Deja sincronizat azi"
+
+#: ../mal-conduit/src/mal-conduit.c:298
+msgid "Only sync MAL once a day"
+msgstr "Sincronizează MAL doar o dată pe zi"
+
+#: ../mal-conduit/src/mal-conduit-capplet.c:118
+#: ../memo/memo-conduit-control-applet.c:135
+msgid "Eskil Heyn Olsen <deity@eskil.dk>"
+msgstr "Eskil Heyn Olsen <deity@eskil.dk>"
+
+#: ../mal-conduit/src/mal-conduit-capplet.c:120
+msgid "Gnome Pilot MAL conduit"
+msgstr "Gnome Pilot MAL conduit"
+
+#: ../mal-conduit/src/mal-conduit-capplet.c:121
+msgid "(C) 1999 the Free Software Foundation"
+msgstr "(C) 1999 Free Software Foundation"
+
+#: ../mal-conduit/src/mal-conduit-capplet.c:123
+msgid ""
+"Configuration utility for the MAL conduit.\n"
+"MAL is the Mobile Application Link protocol, see www.mobilelink.org for more."
+msgstr ""
+"Utilitar de configurare pentru MAL conduit.\n"
+"MAL este protocolul Mobile Application Link, vezi www.mobilelink.org."
+
+#: ../mal-conduit/src/mal-conduit-capplet.c:126
+#: ../memo/memo-conduit-control-applet.c:141
+msgid "gnome-unknown.xpm"
+msgstr "gnome-unknown.xpm"
+
+#: ../mal-conduit/src/mal-conduit-capplet.c:153
+#: ../memo/memo-conduit-control-applet.c:166
+msgid "Enabled"
+msgstr "Activat"
+
+#: ../mal-conduit/src/mal-conduit-capplet.c:206
+#: ../memo/memo-conduit-control-applet.c:219
+msgid "Conduit state"
+msgstr "Stare Conduit"
+
+#: ../mal-conduit/src/mal-conduit-capplet.c:250
+#: ../mal-conduit/src/mal-conduit-capplet.c:265
+#: ../memo/memo-conduit-control-applet.c:260
+#: ../memo/memo-conduit-control-applet.c:271
+msgid ""
+"No pilot configured, please choose the\n"
+"'Pilot Link Properties' capplet first."
+msgstr ""
+"Nici un dispozitiv configurat, mai întâi\n"
+"alegeți „Proprietăți legătură pilot” capplet."
+
+#: ../mal-conduit/src/mal-conduit-capplet.c:271
+msgid "Not connected to the gnome-pilot daemon"
+msgstr "Neconectat la serviciul gnome-pilot"
+
+#: ../mal-conduit/src/mal-conduit-capplet.c:276
+msgid ""
+"An error occurred when trying to fetch\n"
+"pilot list from the gnome-pilot daemon"
+msgstr ""
+"S-a produs o eroare la obținerea\n"
+"listei dispozitvelor de la serviciul gnome-pilot"
+
+#: ../memo/memo-conduit-control-applet.c:137
+msgid "Gpilotd memo conduit"
+msgstr "Gpilotd memo conduit"
+
+#: ../memo/memo-conduit-control-applet.c:138
+msgid "(C) 1998 the Free Software Foundation"
+msgstr "(C) 1998 Free Software Foundation"
+
+#: ../memo/memo-conduit-control-applet.c:140
+msgid "Configuration utility for the memo conduit.\n"
+msgstr "Utilitar de configurare pentru memo conduit.\n"
+
+#: ../memo/memo-conduit-control-applet.c:288
+#: ../memo/memo-conduit-control-applet.c:289
+msgid "Cannot initialze the GnomePilot Daemon"
+msgstr "Nu pot iniţializa Serviciul GnomePilot"
+
+#: ../memo/memo-conduit-control-applet.c:295
+#: ../memo/memo-conduit-control-applet.c:296
+msgid "Cannot connect to the GnomePilot Daemon"
+msgstr "Nu mă pot conecta la serviciul GnomePilot"
+
+#: ../time/time-conduit.c:123
+msgid "Please note, that PalmOS 3.3 can not properly set the time."
+msgstr "Informare, PalmOS 3.3 nu poate configura corect data."
+
+#: ../time/time-conduit.c:197
+msgid "Unable to set time due to PalmOS 3.3"
+msgstr "Nu pot configura data din cauza lui PalmOS 3.3"

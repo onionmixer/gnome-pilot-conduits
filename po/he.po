@@ -1,0 +1,174 @@
+# translation of daas.txt.po to Hebrew
+# This file is distributed under the same license as the PACKAGE package.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# Gil 'Dolfin' Osher <dolfin@rpg.org.il>, 2003
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: daas.txt\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2011-01-25 23:56+0200\n"
+"PO-Revision-Date: 2011-01-25 23:59+0200\n"
+"Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
+"Language-Team: Hebrew <he@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: KBabel 1.0\n"
+
+#: ../email/email_conduit.c:69
+#, c-format
+msgid "Unable load key email-conduit/%s/sendmail: %s"
+msgstr "לא ניתן לטעון מפתח email-conduit/%s/sendmail:‏ %s"
+
+#: ../email/email_conduit.c:77
+#, c-format
+msgid "Unable load key email-conduit/%s/send_action: %s"
+msgstr "לא ניתן לטעון מפתח email-conduit/%s/send_action:‏ %s"
+
+#: ../email/email_conduit.c:88
+#, c-format
+msgid "Unable load key email-conduit/%s/receive_action: %s"
+msgstr "לא ניתן לטעון מפתח email-conduit/%s/receive_action:‏ %s"
+
+#. send_action option menu
+#: ../email/email_conduit.c:810
+msgid "Send Action:"
+msgstr "שליחת פעולה:"
+
+#: ../email/email_conduit.c:813
+msgid "Delete from PDA"
+msgstr "מחק ממחשב כף היד"
+
+#: ../email/email_conduit.c:815
+msgid "File on PDA"
+msgstr "קובץ על מחשב כף היד"
+
+#. from_address entry
+#: ../email/email_conduit.c:822
+msgid "From:"
+msgstr "מאת:"
+
+#. sendmail entry
+#: ../email/email_conduit.c:831
+msgid "Sendmail command:"
+msgstr "פקודת Sendmail:"
+
+#. receive_action option menu
+#: ../email/email_conduit.c:841
+msgid "Receive Action:"
+msgstr "פעולת קבלה:"
+
+#: ../email/email_conduit.c:844
+msgid "Copy from Inbox"
+msgstr "העתק מתיבת הדואר הנכנס"
+
+#: ../email/email_conduit.c:846
+msgid "Delete from Inbox"
+msgstr "מחק מתיבת הדואר הנכנס"
+
+#: ../email/email_conduit.c:848
+msgid "Mirror Inbox"
+msgstr "ראי תיבת דואר נכנס"
+
+#. mbox_file entry
+#: ../email/email_conduit.c:856
+msgid "Copy mail from:"
+msgstr "העתקת דואר מ־:"
+
+#: ../email/email_conduit.c:859
+msgid "Select a file"
+msgstr "נא לבחור בקובץ"
+
+#: ../expense/expense_conduit.c:252
+msgid "Unknown Currency Symbol"
+msgstr "סמל מטבע לא ידוע"
+
+#: ../expense/expense_conduit.c:298 ../expense/expense_conduit.c:300
+msgid "No dir specified. Please run expense conduit capplet first."
+msgstr "לא צויין. הפעל את לוח הבקרה של מובל ההוצאות קודם."
+
+#: ../expense/expense_conduit.c:487
+msgid "Day/Month/Year"
+msgstr "יום/חודש/שנה"
+
+#: ../expense/expense_conduit.c:488
+msgid "Month/Day/Year"
+msgstr "חודש/יום/שנה"
+
+#: ../expense/expense_conduit.c:489
+msgid "Since 1970-01-01 (in sec)"
+msgstr "החל מ 01-01-1970 (בשניות)"
+
+#: ../expense/expense_conduit.c:490
+msgid "Local format"
+msgstr "תבנית מקומית"
+
+#: ../expense/expense_conduit.c:499
+msgid "Simple"
+msgstr "פשוט"
+
+#: ../expense/expense_conduit.c:500
+msgid "Complex"
+msgstr "מורכב"
+
+#: ../expense/expense_conduit.c:512
+msgid "Expense Directory:"
+msgstr "ספריית ההוצאות:"
+
+#: ../expense/expense_conduit.c:513
+msgid "Directory Mode:"
+msgstr "מצב תיקייה:"
+
+#: ../expense/expense_conduit.c:514
+msgid "File Mode:"
+msgstr "מצב קובץ:"
+
+#. set the date format
+#: ../expense/expense_conduit.c:535
+msgid "Date Format:"
+msgstr "תבנית התאריך:"
+
+#. set the writeout format
+#: ../expense/expense_conduit.c:549
+msgid "Output Format:"
+msgstr "תבנית הפלט:"
+
+#: ../memo_file/memo_file_conduit.c:1295
+msgid "Memos directory:"
+msgstr "ספריית התזכירים:"
+
+#: ../memo_file/memo_file_conduit.c:1296
+msgid "Ignore start:"
+msgstr "התחלת התעלמות:"
+
+#: ../memo_file/memo_file_conduit.c:1297
+msgid "Ignore end:"
+msgstr "סיום התעלמות:"
+
+#: ../memo_file/memo_file_conduit.c:1298
+msgid "Directory mode:"
+msgstr "מצב ספרייה:"
+
+#: ../memo_file/memo_file_conduit.c:1299
+msgid "Files mode:"
+msgstr "מצב קבצים:"
+
+#: ../memo_file/memo_file_conduit.c:1300
+msgid "Secret files mode:"
+msgstr "מצב קבצים סודיים:"
+
+#: ../memo_file/memo_file_conduit.c:1513 ../memo_file/memo_file_conduit.c:1515
+msgid "No dir specified. Please run memo_file conduit capplet first."
+msgstr "לא צויינה סיפרייה. אנא הפעל את לוח הבקרה memo_file conduit קודם."
+
+#: ../time/time-conduit.c:105
+msgid "Please note, that PalmOS 3.3 can not properly set the time."
+msgstr "נא לשים לב ש־PalmOS 3.3 לא יכול להגדיר את השעה כראוי."
+
+#: ../time/time-conduit.c:179
+msgid "Unable to set time due to PalmOS 3.3"
+msgstr "לא ניתן להגדיר את הזמן עקב PalmOS 3.3"
+
+#~ msgid "Select an mbox file or an MH directory"
+#~ msgstr "בחר תיבת דואר או סיפריית MH"

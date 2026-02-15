@@ -1,0 +1,221 @@
+# gnome-pilot Greek translation.
+# Copyright (C) 2000 Free Software Foundation, Inc.
+# Spiros Papadimitriou <spapadim+@cs.cmu.edu>, 2000.
+# Simos Xenitellis <simos@hellug.gr>, 2000.
+#
+# spyros:
+#   Did initial 270 messages (approx.).
+# simos:
+#   250 mensajes traducidos, 19 traducciones difusas, 25 mensajes sin traducir.
+#   Updated the above, now done 294 messages.
+# simos: 319 messages, 17Feb2001. (sgpbea)
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-pilot 0.1.57pre1\n"
+"POT-Creation-Date: 2004-04-10 03:37+0200\n"
+"PO-Revision-Date: 2004-04-13 18:46+0200\n"
+"Last-Translator: Velonis Petros <velonis@freemail.gr>\n"
+"Language-Team: Greek <gnomehellas@gmx.net>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: email/email_conduit.c:648
+msgid "Select an mbox file or an MH directory"
+msgstr ""
+
+#  send_action option menu
+#: email/email_conduit.c:678
+msgid "Send Action"
+msgstr "Αποστολή Ενέργειας"
+
+#: email/email_conduit.c:681
+msgid "Delete from PDA"
+msgstr "Διαγραφή από το PDA"
+
+#: email/email_conduit.c:686
+msgid "File on PDA"
+msgstr "Αρχείο στο PDA"
+
+#  from_address entry
+#: email/email_conduit.c:697
+msgid "From:"
+msgstr "Από:"
+
+#  sendmail entry
+#: email/email_conduit.c:704
+msgid "Sendmail command"
+msgstr "Εντολή SendMail"
+
+#  receive_action option menu
+#: email/email_conduit.c:711
+msgid "Receive Action"
+msgstr "Λήψη Ενέργειας"
+
+#: email/email_conduit.c:714
+msgid "Copy from Inbox"
+msgstr "Αντιγραφή από το Γραμματοκιβώτιο"
+
+#: email/email_conduit.c:719
+msgid "Delete from Inbox"
+msgstr "Διαγραφή από το Γραμματοκιβώτιο"
+
+#: email/email_conduit.c:724
+msgid "Mirror Inbox"
+msgstr ""
+
+#  mbox_file entry
+#: email/email_conduit.c:735
+msgid "Copy mail from"
+msgstr "Αντιγραφή γράμματος από"
+
+#: expense/expense_conduit.c:214
+msgid "Unknown Currency Symbol"
+msgstr "Άγνωστο Σύμβολο Νομίσματος"
+
+#: expense/expense_conduit.c:252
+#: expense/expense_conduit.c:254
+msgid "No dir specified. Please run expense conduit capplet first."
+msgstr "Δεν καθορίστηκε κατάλογος.  Παρακαλώ εκτελέστε πρώτα το εφαρμογίδιο ελέγχου του αγωγού εξόδων."
+
+#: expense/expense_conduit.c:407
+msgid "Day/Month/Year"
+msgstr "Ημέρα/Μήνας/Έτος"
+
+#: expense/expense_conduit.c:408
+msgid "Month/Day/Year"
+msgstr "Μήνας/Ημέρα/Έτος"
+
+#: expense/expense_conduit.c:409
+msgid "Since 1970-01-01 (in sec)"
+msgstr "Από 1970-01-01 (σε δ/λεπτά)"
+
+#: expense/expense_conduit.c:410
+msgid "Local format"
+msgstr "Τοπική μορφή"
+
+#: expense/expense_conduit.c:419
+msgid "Simple"
+msgstr "Απλή"
+
+#: expense/expense_conduit.c:420
+msgid "Complex"
+msgstr "Σύνθετη"
+
+#: expense/expense_conduit.c:432
+msgid "Expense Directory"
+msgstr "Κατάλογος Εξόδων"
+
+#: expense/expense_conduit.c:433
+msgid "Directory Mode"
+msgstr "Κατάσταση Καταλόγου"
+
+#: expense/expense_conduit.c:434
+msgid "File Mode"
+msgstr "Κατάσταση Αρχείου"
+
+#. set the date format
+#: expense/expense_conduit.c:456
+msgid "Date Format"
+msgstr "Μορφή Ημ/νίας"
+
+#. set the writeout format
+#: expense/expense_conduit.c:475
+msgid "Output Format"
+msgstr "Μορφή Εξόδου"
+
+#: memo_file/memo_file_conduit.c:1234
+msgid "Memos directory:"
+msgstr "Κατάλογος σημειωμάτων:"
+
+#: memo_file/memo_file_conduit.c:1235
+msgid "Ignore start:"
+msgstr "Αγνόηση αρχής:"
+
+#: memo_file/memo_file_conduit.c:1236
+msgid "Ignore end:"
+msgstr "Αγνόηση τέλους:"
+
+#: memo_file/memo_file_conduit.c:1237
+msgid "Directory mode:"
+msgstr "Κατάσταση καταλόγου:"
+
+#: memo_file/memo_file_conduit.c:1238
+msgid "Files mode:"
+msgstr "Κατάσταση αρχείων:"
+
+#: memo_file/memo_file_conduit.c:1239
+msgid "Secret files mode:"
+msgstr "Κατάσταση κρυφών αρχείων:"
+
+#: memo_file/memo_file_conduit.c:1450
+#: memo_file/memo_file_conduit.c:1452
+msgid "No dir specified. Please run memo_file conduit capplet first."
+msgstr "Δεν καθορίστηκε κατάλογος.  Παρακαλώ εκτελέστε πρώτα το εφαρμογίδιο ελέγχου του αγωγού σημειωμάτων."
+
+#: mal-conduit/src/mal-conduit.c:186
+#, fuzzy
+msgid "Already synchronized today"
+msgstr "Έτοιμος για συγχρονισμό"
+
+#: mal-conduit/src/mal-conduit.c:338
+msgid "Only sync MAL once a day"
+msgstr ""
+
+#: memo/memo-conduit-control-applet.c:135
+msgid "Eskil Heyn Olsen <deity@eskil.dk>"
+msgstr "Έσκιλ Χάιν Όλσεν <deity@eskil.dk>"
+
+#: memo/memo-conduit-control-applet.c:137
+#, fuzzy
+msgid "Gpilotd memo conduit"
+msgstr "Αγωγός σημειωμάτων του Gpilotd"
+
+#: memo/memo-conduit-control-applet.c:138
+msgid "(C) 1998 the Free Software Foundation"
+msgstr "(C) 1998 Free Software Foundation"
+
+#: memo/memo-conduit-control-applet.c:140
+msgid "Configuration utility for the memo conduit.\n"
+msgstr ""
+
+#: memo/memo-conduit-control-applet.c:141
+msgid "gnome-unknown.xpm"
+msgstr "gnome-unknown.xpm"
+
+#: memo/memo-conduit-control-applet.c:166
+msgid "Enabled"
+msgstr "Ενεργό"
+
+#: memo/memo-conduit-control-applet.c:219
+msgid "Conduit state"
+msgstr "Κατάσταση αγωγού"
+
+#: memo/memo-conduit-control-applet.c:260
+#: memo/memo-conduit-control-applet.c:271
+msgid ""
+"No pilot configured, please choose the\n"
+"'Pilot Link Properties' capplet first."
+msgstr ""
+"Δεν υπάρχουν ρυθμίσεις για καμία συσκευή, παρακαλώ επιλέξτε\n"
+"πρώτα το εφαρμογίδιο ελέγχου 'Ιδιότητες Σύνδεσης Πιλότου'."
+
+#: memo/memo-conduit-control-applet.c:288
+#: memo/memo-conduit-control-applet.c:289
+msgid "Cannot initialze the GnomePilot Daemon"
+msgstr "Αδύνατη η αρχικοποίηση του δαίμονα GnomePilot"
+
+#: memo/memo-conduit-control-applet.c:295
+#: memo/memo-conduit-control-applet.c:296
+msgid "Cannot connect to the GnomePilot Daemon"
+msgstr "Αδύνατη η σύνδεση με το δαίμονα του GnomePilot"
+
+#: time/time-conduit.c:123
+msgid "Please note, that PalmOS 3.3 can not properly set the time."
+msgstr "Προσοχή! Το PalmOS 3.3 δε μπορεί να ορίσει σωστά την ώρα."
+
+#: time/time-conduit.c:197
+msgid "Unable to set time due to PalmOS 3.3"
+msgstr "Αδύνατο να οριστεί η ώρα λόγω του PalmOS 3.3"
+

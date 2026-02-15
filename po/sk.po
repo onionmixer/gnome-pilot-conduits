@@ -1,0 +1,254 @@
+# translation of gnome-pilot-conduits.HEAD.sk.po to Slovak
+# translation of sk.po to Slovak
+# gnome-pilot Slovak translation
+# Copyright (C) 2000, 2001, 2003, 2005 Free Software Foundation, Inc.
+# Stanislav Visnovsky <visnovsky@nenya.ms.mff.cuni.cz>, 2000-2001,2003.
+# Stanislav Visnovsky <visnovsky@kde.org>, 2003.
+# Marcel Telka <marcel@telka.sk>, 2005.
+#
+# $Id$
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-pilot-conduits\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2005-03-05 21:00+0100\n"
+"PO-Revision-Date: 2005-03-05 21:00+0100\n"
+"Last-Translator: Marcel Telka <marcel@telka.sk>\n"
+"Language-Team: Slovak <sk-i18n@lists.linux.sk>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: email/email_conduit.c:648
+msgid "Select an mbox file or an MH directory"
+msgstr "Vyberte súbor mbox alebo priečinok MH"
+
+#. send_action option menu
+#: email/email_conduit.c:678
+msgid "Send Action"
+msgstr "Akcia poslania"
+
+#: email/email_conduit.c:681
+msgid "Delete from PDA"
+msgstr "Odstrániť z PDA"
+
+#: email/email_conduit.c:686
+msgid "File on PDA"
+msgstr "Súbor na PDA"
+
+#. from_address entry
+#: email/email_conduit.c:697
+msgid "From:"
+msgstr "Od:"
+
+#. sendmail entry
+#: email/email_conduit.c:704
+msgid "Sendmail command"
+msgstr "Príkaz sendmail"
+
+#. receive_action option menu
+#: email/email_conduit.c:711
+msgid "Receive Action"
+msgstr "Akcia prijatia"
+
+#: email/email_conduit.c:714
+msgid "Copy from Inbox"
+msgstr "Kopírovať z Inboxu"
+
+#: email/email_conduit.c:719
+msgid "Delete from Inbox"
+msgstr "Odstrániť z Inboxu"
+
+#: email/email_conduit.c:724
+msgid "Mirror Inbox"
+msgstr "Kópia Inboxu"
+
+#. mbox_file entry
+#: email/email_conduit.c:735
+msgid "Copy mail from"
+msgstr "Kopírovať správu z"
+
+#: expense/expense_conduit.c:214
+msgid "Unknown Currency Symbol"
+msgstr "Neznámy symbol pre menu"
+
+#: expense/expense_conduit.c:252 expense/expense_conduit.c:254
+msgid "No dir specified. Please run expense conduit capplet first."
+msgstr ""
+"Neuvedený priečinok. Prosím, spustite najskôr aplet ovládacieho centra pre "
+"výdavky."
+
+#: expense/expense_conduit.c:407
+msgid "Day/Month/Year"
+msgstr "Deň/Mesiac/Rok"
+
+#: expense/expense_conduit.c:408
+msgid "Month/Day/Year"
+msgstr "Mesiac/Deň/Rok"
+
+#: expense/expense_conduit.c:409
+msgid "Since 1970-01-01 (in sec)"
+msgstr "Od 1970-01-01 (v sek)"
+
+#: expense/expense_conduit.c:410
+msgid "Local format"
+msgstr "Lokálny formát"
+
+#: expense/expense_conduit.c:419
+msgid "Simple"
+msgstr "Jednoduchý"
+
+#: expense/expense_conduit.c:420
+msgid "Complex"
+msgstr "Komplexný"
+
+#: expense/expense_conduit.c:432
+msgid "Expense Directory"
+msgstr "Priečinok pre výdavky"
+
+#: expense/expense_conduit.c:433
+msgid "Directory Mode"
+msgstr "Mód priečinku"
+
+#: expense/expense_conduit.c:434
+msgid "File Mode"
+msgstr "Mód súboru"
+
+#. set the date format
+#: expense/expense_conduit.c:456
+msgid "Date Format"
+msgstr "Formát dátumu"
+
+#. set the writeout format
+#: expense/expense_conduit.c:475
+msgid "Output Format"
+msgstr "Výstupný formát"
+
+#: memo_file/memo_file_conduit.c:1237
+msgid "Memos directory:"
+msgstr "Priečinok pre memo súbory:"
+
+#: memo_file/memo_file_conduit.c:1238
+msgid "Ignore start:"
+msgstr "Ignorovať začiatok:"
+
+#: memo_file/memo_file_conduit.c:1239
+msgid "Ignore end:"
+msgstr "Ignorovať koniec:"
+
+#: memo_file/memo_file_conduit.c:1240
+msgid "Directory mode:"
+msgstr "Mód priečinku:"
+
+#: memo_file/memo_file_conduit.c:1241
+msgid "Files mode:"
+msgstr "Mód súborov:"
+
+#: memo_file/memo_file_conduit.c:1242
+msgid "Secret files mode:"
+msgstr "Mód tajných súborov:"
+
+#: memo_file/memo_file_conduit.c:1453 memo_file/memo_file_conduit.c:1455
+msgid "No dir specified. Please run memo_file conduit capplet first."
+msgstr ""
+"Neuvedený priečinok. Prosím, spustite najprv aplet ovládacieho centra pre "
+"memo spojku."
+
+#: mal-conduit/src/mal-conduit.c:186
+msgid "Already synchronized today"
+msgstr "Dnes už synchronizované"
+
+#: mal-conduit/src/mal-conduit.c:338
+msgid "Only sync MAL once a day"
+msgstr "Synchronizovať MAL iba raz za deň"
+
+#: mal-conduit/src/mal-conduit-capplet.c:118
+#: memo/memo-conduit-control-applet.c:135
+msgid "Eskil Heyn Olsen <deity@eskil.dk>"
+msgstr "Eskil Heyn Olsen <deity@eskil.dk>"
+
+#: mal-conduit/src/mal-conduit-capplet.c:120
+msgid "Gnome Pilot MAL conduit"
+msgstr "Spojka Gnome Pilot MAL"
+
+#: mal-conduit/src/mal-conduit-capplet.c:121
+msgid "(C) 1999 the Free Software Foundation"
+msgstr "© 1999 the Free Software Foundation"
+
+#: mal-conduit/src/mal-conduit-capplet.c:123
+msgid ""
+"Configuration utility for the MAL conduit.\n"
+"MAL is the Mobile Application Link protocol, see www.mobilelink.org for more."
+msgstr ""
+"Konfiguračný nástroj pre spojku MAL.\n"
+"MAL je protokol Mobile Application Link, viac sa dozviete na www.mobilelink."
+"org."
+
+#: mal-conduit/src/mal-conduit-capplet.c:126
+#: memo/memo-conduit-control-applet.c:141
+msgid "gnome-unknown.xpm"
+msgstr "gnome-unknown.xpm"
+
+#: mal-conduit/src/mal-conduit-capplet.c:153
+#: memo/memo-conduit-control-applet.c:166
+msgid "Enabled"
+msgstr "Povolená"
+
+#: mal-conduit/src/mal-conduit-capplet.c:206
+#: memo/memo-conduit-control-applet.c:219
+msgid "Conduit state"
+msgstr "Stav spojky"
+
+#: mal-conduit/src/mal-conduit-capplet.c:250
+#: mal-conduit/src/mal-conduit-capplet.c:265
+#: memo/memo-conduit-control-applet.c:260
+#: memo/memo-conduit-control-applet.c:271
+msgid ""
+"No pilot configured, please choose the\n"
+"'Pilot Link Properties' capplet first."
+msgstr ""
+"Nenastavený žiadny pilot, prosím, najprv\n"
+"použite applet \"Vlastnosti pripojenia pilota\"."
+
+#: mal-conduit/src/mal-conduit-capplet.c:271
+msgid "Not connected to the gnome-pilot daemon"
+msgstr "Nie je pripojené k démonu gnome-pilot"
+
+#: mal-conduit/src/mal-conduit-capplet.c:276
+msgid ""
+"An error occured when trying to fetch\n"
+"pilot list from the gnome-pilot daemon"
+msgstr ""
+"Vyskytla sa chyba pri pokuse o získanie\n"
+"zoznam pilota z démona gnome-pilot"
+
+#: memo/memo-conduit-control-applet.c:137
+msgid "Gpilotd memo conduit"
+msgstr "Spojka poznámok Gpilotd"
+
+#: memo/memo-conduit-control-applet.c:138
+msgid "(C) 1998 the Free Software Foundation"
+msgstr "© 1998 the Free Software Foundation"
+
+#: memo/memo-conduit-control-applet.c:140
+msgid "Configuration utility for the memo conduit.\n"
+msgstr "Nástroj pre konfiguráciu spojky pre poznámky.\n"
+
+#: memo/memo-conduit-control-applet.c:288
+#: memo/memo-conduit-control-applet.c:289
+msgid "Cannot initialze the GnomePilot Daemon"
+msgstr "Nie je možné inicializovať démona GnomePilot"
+
+#: memo/memo-conduit-control-applet.c:295
+#: memo/memo-conduit-control-applet.c:296
+msgid "Cannot connect to the GnomePilot Daemon"
+msgstr "Nie je možné sa spojiť s démonom GnomePilot"
+
+#: time/time-conduit.c:123
+msgid "Please note, that PalmOS 3.3 can not properly set the time."
+msgstr "Uvedomte si, že PalmOS 3.3 nedokáže správne nastaviť čas."
+
+#: time/time-conduit.c:197
+msgid "Unable to set time due to PalmOS 3.3"
+msgstr "Nie je možné nastaviť čas kvôli PalmOS 3.3"

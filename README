@@ -1,0 +1,74 @@
+GNOME Pilot Conduits 4.0.1
+==========================
+
+This is a fork of the original [GNOME Pilot Conduits](https://download.gnome.org/sources/gnome-pilot-conduits/)
+project (last upstream release: 2.32.1, 2011), modernized to build and run on
+current Linux distributions (Ubuntu 22.04+ / GNOME 42+).
+
+Upstream source: https://download.gnome.org/sources/gnome-pilot-conduits/
+
+Overview
+--------
+
+GNOME Pilot Conduits provides additional conduits for
+[gnome-pilot](https://github.com/onionmixer/gnome-pilot):
+
+- **time** — Sets the PDA clock to the system time on every sync.
+- **memo_file** — Syncs memos to a directory on the desktop.
+- **email** — Transfers email messages to the PDA.
+- **expense** — Syncs expense records.
+
+What Changed (Migration from upstream 2.32.1)
+----------------------------------------------
+
+| Component           | Upstream (2.32.1)         | This Fork (4.0.1)                    |
+|---------------------|---------------------------|--------------------------------------|
+| GTK                 | GTK 2 / GTK 3            | GTK 4 (>= 4.6)                      |
+| Configuration       | GConf / gnome-config      | GKeyFile (GLib native)              |
+| Translations        | Intltool                  | Native gettext (AM_GLIB_GNU_GETTEXT) |
+| Removed Conduits    | mal (AvantGo), memo       | Removed (obsolete)                   |
+| Removed Libraries   | libgnome, libgnomeui      | Removed (not needed with GTK 4)     |
+
+### Configuration Migration
+
+Each conduit includes automatic migration of user settings from the old
+GNOME 2 path (`~/.gnome2/gnome-pilot.d/`) to the new location
+(`~/.gnome-pilot/`).
+
+Requirements
+------------
+
+- GTK 4 (>= 4.6)
+- gnome-pilot (>= 4.0.0)
+- libxml2
+- pilot-link (>= 0.13.1)
+
+Building
+--------
+
+```sh
+./configure --prefix=/usr
+make
+make install
+```
+
+For Debian/Ubuntu packaging:
+
+```sh
+dpkg-buildpackage -us -uc -b
+```
+
+Bug Reports
+-----------
+
+Please report issues at https://github.com/onionmixer/gnome-pilot-conduits/issues
+
+License
+-------
+
+GPL-2.0-or-later
+
+Original Authors
+-----------------
+
+Eskil Heyn Olsen, JP Rosevear, and the GNOME community (2000-2011).

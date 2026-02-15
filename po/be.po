@@ -1,0 +1,212 @@
+# translation of gnome-pilot-conduits.HEAD.po to Belarusian
+# This file is distributed under the same license as the PACKAGE package.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# Vital Khilko <dojlid@mova.org>, 2003
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-pilot-conduits.HEAD\n"
+"POT-Creation-Date: 2003-07-16 12:44-0400\n"
+"PO-Revision-Date: 2003-02-25 14:47+0200\n"
+"Last-Translator: Vital Khilko <dojlid@mova.org>\n"
+"Language-Team: Belarusian <i18n@mova.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: KBabel 1.0\n"
+
+#: email/email_conduit.c:648
+msgid "Select an mbox file or an MH directory"
+msgstr "Выбярыце файл пошты \"mbox\" ці каталёг \"MH\""
+
+#. send_action option menu
+#: email/email_conduit.c:678
+msgid "Send Action"
+msgstr "Дзеяньне адпраўкі"
+
+#: email/email_conduit.c:681
+msgid "Delete from PDA"
+msgstr "Выдаліць з PDA"
+
+#: email/email_conduit.c:686
+msgid "File on PDA"
+msgstr "Файл на PDA"
+
+#. from_address entry
+#: email/email_conduit.c:697
+msgid "From:"
+msgstr "Ад:"
+
+#. sendmail entry
+#: email/email_conduit.c:704
+msgid "Sendmail command"
+msgstr "Каманда адпраўкі пошты"
+
+#. receive_action option menu
+#: email/email_conduit.c:711
+msgid "Receive Action"
+msgstr "Дзеяньне арыманьня"
+
+#: email/email_conduit.c:714
+msgid "Copy from Inbox"
+msgstr "Скапіяваць з атрыманага"
+
+#: email/email_conduit.c:719
+msgid "Delete from Inbox"
+msgstr "Выдаліць з атрыманага"
+
+#: email/email_conduit.c:724
+msgid "Mirror Inbox"
+msgstr "Люстра атрыманага"
+
+#. mbox_file entry
+#: email/email_conduit.c:735
+msgid "Copy mail from"
+msgstr "Скапіяваць пошту з"
+
+#: expense/expense_conduit.c:214
+msgid "Unknown Currency Symbol"
+msgstr "невядомы сымбаль валюты"
+
+#: expense/expense_conduit.c:252 expense/expense_conduit.c:254
+msgid "No dir specified. Please run expense conduit capplet first."
+msgstr ""
+"Не пазначаны каталёг. Калі ласка, сьпярша запусьціце аплет \"expense conduit"
+"\"."
+
+#: expense/expense_conduit.c:407
+msgid "Day/Month/Year"
+msgstr "Дзень/Месяц/Год"
+
+#: expense/expense_conduit.c:408
+msgid "Month/Day/Year"
+msgstr "Месяц/Дзень/Год"
+
+#: expense/expense_conduit.c:409
+msgid "Since 1970-01-01 (in sec)"
+msgstr "З 1970-01-01 (у сэкундах)"
+
+#: expense/expense_conduit.c:410
+msgid "Local format"
+msgstr "Мясцовы фармат"
+
+#: expense/expense_conduit.c:419
+msgid "Simple"
+msgstr "Просты"
+
+#: expense/expense_conduit.c:420
+msgid "Complex"
+msgstr "Комплекс"
+
+#: expense/expense_conduit.c:432
+msgid "Expense Directory"
+msgstr "Каталёг выдаткаў"
+
+#: expense/expense_conduit.c:433
+msgid "Directory Mode"
+msgstr "Рэжым каталёга"
+
+#: expense/expense_conduit.c:434
+msgid "File Mode"
+msgstr "Рэжым файла"
+
+#. set the date format
+#: expense/expense_conduit.c:456
+msgid "Date Format"
+msgstr "Фармат даты"
+
+#. set the writeout format
+#: expense/expense_conduit.c:475
+msgid "Output Format"
+msgstr "Фармат вываду"
+
+#: memo_file/memo_file_conduit.c:1234
+msgid "Memos directory:"
+msgstr "Каталёг напамінаў:"
+
+#: memo_file/memo_file_conduit.c:1235
+msgid "Ignore start:"
+msgstr "Ігнараваць пачатак:"
+
+#: memo_file/memo_file_conduit.c:1236
+msgid "Ignore end:"
+msgstr "Ігнараваць канец:"
+
+#: memo_file/memo_file_conduit.c:1237
+msgid "Directory mode:"
+msgstr "Рэжым каталёга:"
+
+#: memo_file/memo_file_conduit.c:1238
+msgid "Files mode:"
+msgstr "Рэжым файла:"
+
+#: memo_file/memo_file_conduit.c:1239
+msgid "Secret files mode:"
+msgstr "Рэжым сакрэтных файлаў:"
+
+#: memo_file/memo_file_conduit.c:1450 memo_file/memo_file_conduit.c:1452
+msgid "No dir specified. Please run memo_file conduit capplet first."
+msgstr ""
+"Не пазначаны каталёг. Калі ласка, сьпярша запусьціце аплет \"memo_file "
+"conduit\"."
+
+#: mal-conduit/src/mal-conduit.c:186
+msgid "Already synchronized today"
+msgstr ""
+
+#: mal-conduit/src/mal-conduit.c:338
+msgid "Only sync MAL once a day"
+msgstr ""
+
+#: memo/memo-conduit-control-applet.c:135
+msgid "Eskil Heyn Olsen <deity@eskil.dk>"
+msgstr ""
+
+#: memo/memo-conduit-control-applet.c:137
+msgid "Gpilotd memo conduit"
+msgstr ""
+
+#: memo/memo-conduit-control-applet.c:138
+msgid "(C) 1998 the Free Software Foundation"
+msgstr ""
+
+#: memo/memo-conduit-control-applet.c:140
+msgid "Configuration utility for the memo conduit.\n"
+msgstr ""
+
+#: memo/memo-conduit-control-applet.c:141
+msgid "gnome-unknown.xpm"
+msgstr ""
+
+#: memo/memo-conduit-control-applet.c:166
+msgid "Enabled"
+msgstr ""
+
+#: memo/memo-conduit-control-applet.c:219
+msgid "Conduit state"
+msgstr ""
+
+#: memo/memo-conduit-control-applet.c:260
+#: memo/memo-conduit-control-applet.c:271
+msgid ""
+"No pilot configured, please choose the\n"
+"'Pilot Link Properties' capplet first."
+msgstr ""
+
+#: memo/memo-conduit-control-applet.c:288
+#: memo/memo-conduit-control-applet.c:289
+msgid "Cannot initialze the GnomePilot Daemon"
+msgstr ""
+
+#: memo/memo-conduit-control-applet.c:295
+#: memo/memo-conduit-control-applet.c:296
+msgid "Cannot connect to the GnomePilot Daemon"
+msgstr ""
+
+#: time/time-conduit.c:123
+msgid "Please note, that PalmOS 3.3 can not properly set the time."
+msgstr ""
+
+#: time/time-conduit.c:197
+msgid "Unable to set time due to PalmOS 3.3"
+msgstr ""
