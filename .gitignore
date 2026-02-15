@@ -1,0 +1,55 @@
+# Compiled objects
+*.o
+*.lo
+*.la
+*.a
+*.so
+*.lai
+
+# Libtool / build directories
+.libs/
+.deps/
+
+# Autotools generated files
+/aclocal.m4
+/autom4te.cache/
+/compile
+/config.guess
+/config.sub
+/configure
+/depcomp
+/install-sh
+/ltmain.sh
+/missing
+/ylwrap
+Makefile.in
+/config.h.in
+
+# Configure output
+/config.h
+/config.log
+/config.status
+/libtool
+/stamp-h1
+Makefile
+
+# Generated from *.in templates
+/gnome-pilot-conduits.spec
+email/sendmail.conduit
+expense/expense.conduit
+memo_file/memofile.conduit
+time/time.conduit
+
+# Gettext / i18n
+po/*.gmo
+po/stamp-it
+po/POTFILES
+
+# Debian build artifacts
+debian/gnome-pilot-conduits/
+debian/files
+debian/*.debhelper.log
+debian/*.substvars
+debian/debhelper-build-stamp
+debian/autoreconf.before
+debian/autoreconf.after
